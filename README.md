@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/lbngoc/verso-translate/releases/latest"><img src="https://img.shields.io/github/v/release/lbngoc/verso-translate?label=Version&color=2f7bbf" alt="Version"></a>
   <a href="https://github.com/lbngoc/verso-translate/releases"><img src="https://img.shields.io/github/downloads/lbngoc/verso-translate/total?label=Downloads&color=2f7bbf" alt="Downloads"></a>
-  <a href="#-homebrew-macos"><img src="https://img.shields.io/badge/Homebrew%20Cask-lbngoc%2Fverso%2Fverso-2f7bbf" alt="Homebrew Cask"></a>
+  <a href="#-homebrew-macos"><img src="https://img.shields.io/badge/Homebrew%20Cask-lbngoc%2Ftap%2Fverso-2f7bbf" alt="Homebrew Cask"></a>
   <a href="#-winget-windows"><img src="https://img.shields.io/badge/WinGet-lbngoc.Verso-2f7bbf" alt="WinGet"></a>
   <img src="https://img.shields.io/badge/macOS-13.0%2B-5ba02e" alt="macOS 13.0+">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-5ba02e" alt="Windows 10 | 11">
@@ -38,7 +38,7 @@
 ### 🍺 Homebrew (macOS)
 
 ```bash
-brew install --cask lbngoc/verso/verso
+brew install --cask lbngoc/tap/verso
 ```
 
 > **Updates:** Verso updates itself once you agree to the automatic check, so `brew upgrade` is not needed
@@ -96,11 +96,12 @@ The Windows build is not code-signed yet. On "Windows protected your PC" choose 
 ### 🔥 Highlights
 
 - ⌨️ **Select, press, read** — `Alt+Shift+Z` shows a small tooltip next to the selection that grows into the translation
-- 🔊 **Speak** — `Alt+Shift+S` reads the selection aloud without opening a window
+- 🔊 **Listen** — `Alt+Shift+S` reads the selection aloud without opening a window
 - 🖼️ **Translate a screen region** (optional) — `Alt+Shift+X` dims the screen; drag around text in an image, a video or an app that cannot be selected, and the text opens in the translation panel next to it, where you can correct it before it is translated. Off until you turn it on in **Settings › General › Screen translation**; the picture never leaves your computer's memory
-- 🪟 **Quick panel** — `Alt+Shift+T` (or a click on the tray mark) opens a panel for text you type; `Tab` swaps the languages
+- 🪟 **Translation panel** — click the Dock icon, press `Alt+Shift+T`, or choose it in the menu bar or tray menu to translate text you type; `Tab` swaps the languages. A gear in the panel and popup opens Settings
+- 🧭 **Easy to find** — a Dock icon on macOS (optional), a menu bar or tray icon whose click opens the menu, and a Setup that guides the first steps and the macOS permission
 - 🔁 **Two engines, automatic fallback** — Google Translate and Microsoft Translator (Bing); no account or API key
-- 🎯 **Keyboard-first popup** — it takes keys as soon as the result shows: `c` copy, `s` speak, `-` `=` `0` text size
+- 🎯 **Standard keys in the popup and panel** — `Esc` closes, `⌘C` (Windows `Ctrl+C`) copies the translation when nothing is selected, `⌘−` `⌘=` `⌘0` change the text size
 - 🔄 **Updates itself** — signed, verified downloads, once you agree to the automatic check
 
 ### 📋 Everything
@@ -109,7 +110,7 @@ The Windows build is not code-signed yet. On "Windows protected your PC" choose 
 - 🗣️ **English or Vietnamese interface**
 - 🎨 **Light and dark themes**, with the Verso teal or the system accent
 - ⚙️ **Shortcut recorder** — change any shortcut in **Settings › Shortcuts**; updates never change a key you saved
-- 📋 **Clipboard prefill** — opt in to paste the clipboard into the quick panel
+- 📋 **Clipboard prefill** — opt in to paste new clipboard text into the panel each time it opens
 - 🐞 **Report a problem** from the tray or Settings, with the log tail prefilled into the issue form
 
 ### 🛡️ Privacy

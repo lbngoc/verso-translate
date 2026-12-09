@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/lbngoc/verso-translate/releases/latest"><img src="https://img.shields.io/github/v/release/lbngoc/verso-translate?label=Version&color=2f7bbf" alt="Version"></a>
   <a href="https://github.com/lbngoc/verso-translate/releases"><img src="https://img.shields.io/github/downloads/lbngoc/verso-translate/total?label=Downloads&color=2f7bbf" alt="Downloads"></a>
-  <a href="#-homebrew-macos"><img src="https://img.shields.io/badge/Homebrew%20Cask-lbngoc%2Fverso%2Fverso-2f7bbf" alt="Homebrew Cask"></a>
+  <a href="#-homebrew-macos"><img src="https://img.shields.io/badge/Homebrew%20Cask-lbngoc%2Ftap%2Fverso-2f7bbf" alt="Homebrew Cask"></a>
   <a href="#-winget-windows"><img src="https://img.shields.io/badge/WinGet-lbngoc.Verso-2f7bbf" alt="WinGet"></a>
   <img src="https://img.shields.io/badge/macOS-13.0%2B-5ba02e" alt="macOS 13.0+">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-5ba02e" alt="Windows 10 | 11">
@@ -38,7 +38,7 @@
 ### 🍺 Homebrew (macOS)
 
 ```bash
-brew install --cask lbngoc/verso/verso
+brew install --cask lbngoc/tap/verso
 ```
 
 > **Cập nhật:** Verso tự cập nhật sau khi bạn đồng ý kiểm tra tự động nên không cần `brew upgrade`
@@ -96,11 +96,12 @@ Bộ cài không cần quyền quản trị.
 ### 🔥 Nổi bật
 
 - ⌨️ **Chọn, nhấn, đọc** — `Alt+Shift+Z` hiện tooltip nhỏ cạnh vùng chọn rồi lớn dần thành bản dịch
-- 🔊 **Đọc** — `Alt+Shift+S` đọc văn bản đã chọn mà không mở cửa sổ
+- 🔊 **Nghe** — `Alt+Shift+S` đọc văn bản đã chọn mà không mở cửa sổ
 - 🖼️ **Dịch một vùng màn hình** (tuỳ chọn) — `Alt+Shift+X` làm tối màn hình; kéo quanh chữ trong ảnh, video hay ứng dụng không chọn được chữ, chữ đọc được mở trong bảng dịch ngay cạnh để bạn sửa trước khi dịch. Mặc định tắt, bật ở **Cài đặt › Chung › Dịch màn hình**; ảnh chỉ nằm trong bộ nhớ
-- 🪟 **Bảng dịch nhanh** — `Alt+Shift+T` (hoặc bấm biểu tượng khay) mở bảng cho văn bản bạn tự nhập; `Tab` đổi ngôn ngữ
+- 🪟 **Bảng dịch** — bấm biểu tượng Dock, nhấn `Alt+Shift+T`, hoặc chọn trong menu trên thanh menu / khay để dịch văn bản bạn tự nhập; `Tab` đổi ngôn ngữ. Nút bánh răng trong bảng và popup mở Cài đặt
+- 🧭 **Dễ tìm** — biểu tượng Dock trên macOS (tuỳ chọn), biểu tượng thanh menu hoặc khay mở menu khi bấm, và phần Thiết lập hướng dẫn từng bước đầu tiên cùng quyền trên macOS
 - 🔁 **Hai engine, tự chuyển khi lỗi** — Google Translate và Microsoft Translator (Bing); không cần tài khoản hay API key
-- 🎯 **Popup bấm phím là dùng** — nhận phím ngay khi có kết quả: `c` sao chép, `s` đọc, `-` `=` `0` cỡ chữ
+- 🎯 **Phím chuẩn trong popup và bảng dịch** — `Esc` để đóng, `⌘C` (Windows `Ctrl+C`) chép bản dịch khi không bôi đen chữ nào, `⌘−` `⌘=` `⌘0` đổi cỡ chữ
 - 🔄 **Tự cập nhật** — bản tải về được ký và xác minh, sau khi bạn đồng ý kiểm tra tự động
 
 ### 📋 Đầy đủ
@@ -109,7 +110,7 @@ Bộ cài không cần quyền quản trị.
 - 🗣️ **Giao diện tiếng Anh hoặc tiếng Việt**
 - 🎨 **Chủ đề sáng/tối**, màu nhấn teal của Verso hoặc màu hệ thống
 - ⚙️ **Ghi phím tắt** — đổi mọi phím trong **Cài đặt › Phím tắt**; bản cập nhật không đổi phím bạn đã lưu
-- 📋 **Điền sẵn từ clipboard** — bật tuỳ chọn để dán clipboard vào bảng dịch nhanh
+- 📋 **Điền sẵn từ clipboard** — bật tuỳ chọn để mỗi lần mở bảng dịch, chữ mới trong clipboard được dán vào
 - 🐞 **Báo lỗi** từ khay hoặc Cài đặt, phần cuối log được điền sẵn vào form issue
 
 ### 🛡️ Quyền riêng tư

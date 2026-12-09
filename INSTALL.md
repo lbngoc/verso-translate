@@ -15,8 +15,7 @@ Take the installer from the [latest release](../../releases/latest) page. The fi
 ## Homebrew (macOS)
 
 ```sh
-brew tap lbngoc/verso
-brew install --cask lbngoc/verso/verso
+brew install --cask lbngoc/tap/verso
 ```
 
 The cask removes the download quarantine flag after installing, so the first-launch warning below does not
@@ -46,7 +45,9 @@ from the release page.
 If you installed with Homebrew, skip steps 1–2: start Verso from `Applications`; the cask already cleared the
 quarantine flag, and Accessibility is asked for as in step 3.
 
-1. Open the `.dmg` and drag **Verso** into `Applications`.
+1. Open the `.dmg` and drag **Verso** into `Applications`. On macOS 26 the `.dmg` itself can be blocked the
+   same way ("Not Opened"): dismiss it with **Done**, use **Open Anyway** as in step 2 for the `.dmg`, then
+   continue.
 2. The first launch is blocked by Gatekeeper because the build is not notarized; the alert reads
    "Apple could not verify 'Verso' is free of malware". Dismiss it with **Done** (not **Move to Trash**),
    then open **System Settings › Privacy & Security** and scroll to **Security**: a line about Verso has
@@ -61,8 +62,8 @@ quarantine flag, and Accessibility is asked for as in step 3.
    [TROUBLESHOOTING.md](TROUBLESHOOTING.md)).
 4. Start Verso. The mark (two arrows) appears in the menu bar. Select some text in another app and press
    `Alt+Shift+Z`; the result appears next to the selection. `Alt+Shift+T` opens the quick panel.
-   Verso runs from the menu bar: it has no Dock icon while you are not using one of its windows (setup or
-   Settings).
+   Verso keeps a Dock icon and a menu bar mark; clicking either opens it (turn the Dock icon off in
+   **Settings › General** to keep only the menu bar mark).
 
 Verso starts with the system at login only if **Launch at login** is enabled in Settings.
 
@@ -82,16 +83,37 @@ To remove Verso, use **Settings › Apps › Installed apps › Verso › Uninst
 
 ## First use
 
-The first launch shows a two-step introduction: choose which services may receive your text (Google and
-Microsoft are both on by default; at least one must stay on), then grant the Accessibility permission on
-macOS (a step indicator shows 1 Services · 2 Permission). The second step offers **Check for updates automatically**, pre-checked, with a line about the
-request; leave it on or turn it off. Everything can be changed later in **Settings** from the tray menu.
+The first launch guides you one step at a time (the step number is shown at the top):
+
+1. **Welcome** — what Verso does, in three pictures.
+2. **Services** — choose which services may receive your text (Google and Microsoft are both on by default;
+   at least one must stay on).
+3. **Permission** (macOS) — a picture shows what macOS will ask. **Open System Settings** opens the
+   Accessibility list and turns this window into a small guide beside it; switch Verso on and the guide
+   disappears by itself.
+4. **Try it now** — press your translate shortcut to translate a sample sentence.
+5. **Ready** — a picture of where Verso lives (the Dock and the menu bar on macOS; the tray on Windows),
+   then **Theme**, **Check for updates automatically** (on, with a line about the request) and **Open Verso
+   at login**.
+
+**Start translating** opens the translation panel. If the permission is still missing, a sheet lists what
+will not work yet and lets you grant it or continue anyway. Everything can be changed later in
+**Settings** (the gear in the panel, the app menu, or the tray menu), and **Settings › About › Run Setup
+Again** repeats the introduction.
+
+If you reinstall Verso and macOS no longer lists it as allowed, Setup opens again on the permission step
+(unless you chose **Continue Anyway** before).
+
+On macOS Verso has a Dock icon: click it, or launch Verso again, to open the panel. Hide the icon in
+**Settings › General › Show Verso in the Dock**; Verso then stays in the menu bar. Clicking the menu bar
+(or Windows tray) icon opens the menu; **Settings › General › Clicking the menu bar icon** switches that to
+the panel.
 
 Shortcuts can be changed in **Settings › Shortcuts**: click a field and type the combination (macOS shows
-`⌥⇧Z`), ↺ restores the default (the new defaults: Translate `⌥⇧Z`, Speak `⌥⇧S`, panel `⌥⇧T`; saved keys are never changed by an update) and ⌫ clears it. The three actions are Translate selection, Speak selection
+`⌥⇧Z`), ↺ restores the default (the new defaults: Translate `⌥⇧Z`, Listen `⌥⇧S`, panel `⌥⇧T`; saved keys are never changed by an update) and ⌫ clears it. The three actions are Translate selection, Listen to selection
 and Quick panel. On macOS a global shortcut needs no permission beyond Accessibility; if another app owns
 the combination, Verso says so and asks for another. The same card has an off-by-default option to paste
-the clipboard into the panel when nothing is selected.
+new clipboard text into the panel each time it opens.
 
 ## Screen translation (optional)
 

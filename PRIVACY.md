@@ -30,7 +30,10 @@ does not expose its selection that way, Verso may copy it with a simulated copy,
 the previous clipboard contents back. If some rich formats cannot be restored, the popup says so. Verso does
 not keep a clipboard history and does not send the clipboard anywhere else.
 
-**Copy** in the popup writes the translation to the clipboard; that is the only other clipboard use.
+**Copy** in the popup and the panel writes the translation to the clipboard. With the clipboard prefill option on
+(off by default), Verso reads the clipboard once each time the translation panel opens and pastes new text into
+it; it keeps only a fingerprint of the last pasted text in memory, to avoid pasting it twice. Those are the only
+other clipboard uses.
 
 ## What stays on your device
 

@@ -35,8 +35,9 @@ right-clicking Verso in Applications and choosing **Open**.)
 
 ## The shortcut does nothing
 
-- Make sure Verso is running: the two-arrow mark is in the menu bar or the notification area. Verso has no
-  Dock icon or taskbar button while its windows are closed; that is expected.
+- Make sure Verso is running: the two-arrow mark is in the menu bar or the notification area, and on macOS
+  the Dock icon is there unless you turned it off in **Settings › General**. Click the Dock icon, or
+  launch Verso again, to open the translation panel.
 - The combination may belong to another app or be reserved by the system. Change it in
   **Settings › Shortcuts** (the recorder refuses those with a reason); a conflict is reported
   when you save.
@@ -47,6 +48,21 @@ right-clicking Verso in Applications and choosing **Open**.)
   remove the entry with minus, add `Verso.app` with plus, and switch it on.
 - The quick panel (`Alt+Shift+T` by default; check **Settings › Shortcuts** if you saved another key) works without Accessibility;
   use it to check the engines while the selection path is being fixed.
+
+## Setup opens again after reinstalling Verso (macOS)
+
+Reinstalling can make macOS forget the Accessibility permission, so Verso opens Setup on the permission
+step. Switch Verso on in the list that opens (**Reset and grant again** helps when it is listed but not
+allowed). If you choose **Continue Anyway** Setup does not ask again until the permission has been on once;
+**Settings › Permissions** has the same buttons, and **Settings › About › Run Setup Again** repeats the
+whole introduction.
+
+## I cannot find Verso
+
+- macOS: the Dock icon (click it), the menu bar icon (click it for the menu, which has **Quick Input…**),
+  or Cmd+Tab. If you hid the Dock icon, turn it on in **Settings › General › Show Verso in the Dock**.
+- Windows: the tray icon in the notification area (it may be behind the arrow for hidden icons), or
+  launch Verso again from the Start menu.
 
 ## Nothing is captured, or the popup says no text was selected
 

@@ -5,6 +5,103 @@ the release tag, so a tag needs its section before it is pushed.
 
 ## Unreleased
 
+## 0.1.12 — 2026-12-09
+
+Verso is now easy to find and to start: a Dock icon, a Setup that goes one step at a time, a guided
+permission, and a Settings gear in the panel and popup.
+
+### Changed
+
+- **Verso keeps a Dock icon on macOS** (turn it off in **Settings › General › Show Verso in the Dock**).
+  Click it, launch Verso again, or switch to it with Cmd+Tab and the translation panel opens. With the
+  icon off, Verso is a menu bar app again, and the panel opens as the quick panel.
+- **Starting Verso by hand shows it**: the translation panel opens (Setup first, when it is not finished).
+  Starting at login stays silent. On Windows, launching Verso again does the same.
+- **Clicking the menu bar or tray icon opens the menu** (it used to open the panel). Choose the old
+  behaviour in **Settings › General › Clicking the menu bar icon**.
+- **Setup goes one step at a time**: Welcome, Services, Permission (macOS), a **Try it now** step that
+  translates a sentence with your own shortcut, then Ready. It ends in the panel, with a short hint.
+- **A guide for the permission**: Setup shows a picture of what macOS will ask, then shrinks into a small
+  always-on-top guide beside System Settings until the permission is on. **Settings › Permissions** shows
+  the same picture.
+- **The panel can stay open as Verso's home window** when opened from the Dock, at start or from the
+  app menu: it does not close when you click elsewhere, you can drag it, and it remembers where you left
+  it. Opened by a shortcut or the tray, it stays the quick panel.
+- **A Settings gear in the panel and popup headers**, and a minimal macOS menu (About, Settings…, Window ›
+  Translation Panel).
+- **Settings on macOS 26 has the floating sidebar** of System Settings, and the sidebar no longer
+  collapses.
+- **Plainer messages**: every status and failure message says what to do next.
+- **Speak is now Listen** (**Nghe** in Vietnamese). In the popup and the panel, each text card has its own
+  Copy and Listen buttons (the copy key, Cmd+C or Ctrl+C, is in its tooltip), and Listen turns into Stop while the
+  voice is talking. Listen reads the original text in its own
+  language, so you hear how it sounds, unless the original is already in your language, in which case it
+  reads the translation. Setup's **Try it now** step can read the sample sentence too.
+- **The panel opens where you left it**: the panel shortcut reopens it at the place you moved it to, with
+  no jump (the centre of the screen is only the first place). The panel header has − and + for the text size,
+  only one language list opens at a time, and the result box shows its scroll bar only while it scrolls,
+  like the text box above it.
+- **The panel and the popup share one layout**: a bar on top (languages or direction, text size, pin,
+  Settings, close), each text in its own card with its caption and its own **Copy** and **Listen**
+  buttons, and a status line at the bottom. In the panel the two cards are always the same height, and
+  the panel is a little taller. Notes, hints, the update offer and failures all appear in the status
+  line with an icon instead of between the boxes; the auto-translate mode sits at its right and can still
+  be clicked to change. With auto-translate off, a **Translate** button appears under the text you typed.
+- **Setup starts with your language and look**: interface language, the language to translate into,
+  and the theme and accent as picture tiles (the same tiles are in **Settings › Appearance**).
+- **Verso no longer asks to open at login by itself**: the option is off in Setup and you turn it on in the
+  last step or in **Settings › General**. macOS may show a notice once that Verso can run in the
+  background; if it blocks the item, Settings says where to allow it (System Settings › General › Login
+  Items).
+- **The panel and the popup show the glass**: on macOS 26 the window background is the same clear glass
+  as the sidebar in Settings, and the texts sit on solid capsules and cards that stay readable on any
+  background. **Settings › Appearance › Window look** switches to a plain solid window.
+- **Listen stops**: the button turns into Stop while Verso reads and back when it ends, a second press
+  stops it at once, and hiding the popup or panel stops the voice too. In a pinned popup, Esc only stops
+  the voice.
+- **A screen capture shows the text it read at once**: the source box is locked while it is read and
+  translated, and the status line says "Reading the text…" and "Translating…".
+- **The version shows in the menu bar or tray menu** (first line) and in **Settings › About**.
+- **When Screen Recording is lost after a reinstall**, Setup asks for it right after Accessibility, and
+  **Reset and grant again** is offered for it in Setup and in **Settings › Permissions**.
+
+- **Standard keys in the popup and the panel**: one Esc closes the panel (it used to take two); ⌘C
+  (Windows Ctrl+C) copies the translation when nothing is selected, and ⌘− ⌘= ⌘0 change the text size.
+  The single-letter keys (`c`, `s`, `p`, `-`, `=`, `0`) are gone; Listen and Pin are their buttons.
+- **The clipboard prefill works however the panel opens** (shortcut, menu bar icon, menu, Dock) and pastes
+  only text you copied since the last time, so reopening the panel keeps what you typed.
+- **The result popup stays against the right edge** of the screen near it, instead of jumping to the
+  left of the pointer.
+- **One corner size** for the popup, the panel and the "Translating…" pill.
+
+### Fixed
+
+- **Show Verso in the Dock** and **Clicking the menu bar icon** take effect at once (they used to need
+  Settings closed or a restart).
+- **Closing the result popup no longer opens the panel.**
+- **Listen picks the right voice for short text**: English words are read in English, Vietnamese in
+  Vietnamese, whatever language you translate into.
+- **On Windows, the Alt+Shift shortcuts read the selection in Notepad again**: the Alt key put Notepad
+  in its menu mode (or Windows' keyboard-layout switcher took the front) just as the shortcut fired,
+  so Verso found nothing selected.
+- **Translate screen no longer stops answering** when macOS's text recognition is slow: a faster
+  recogniser takes over after a few seconds, and a read that never finishes ends with a message.
+- **The macOS download opens again**: the `.dmg` downloaded with a browser was refused by macOS before
+  Verso could be installed. Open it, drag Verso to Applications, then follow the first-launch steps in
+  the install guide.
+- **Setup asks again after reinstalling Verso** when the Accessibility permission is gone and you had
+  not chosen **Continue Anyway**. **Settings › About › Run Setup Again** repeats the introduction at any
+  time.
+- **Switching Light and Dark in Settings** now changes the glass of the sidebar, the panel and the popup
+  at once (it used to need a restart).
+- **"Still translating…" keeps its one line** in the popup, with the Esc hint after it.
+- **Windows no longer scroll or show their background** when you drag inside them.
+- **Setup fits small screens**: on a Windows screen with a large scale (for example 150 % on 1440×900) the
+  Setup window used to run past the taskbar and hide its Continue button; it now fits, and the theme and
+  accent pictures share one row.
+- **The permission guide stays on screen** when its help or tip opens beside System Settings: it no
+  longer slides under the Dock.
+
 ## 0.1.11 — 2026-11-25
 
 Settings now looks like the system's own settings, and updates are shown right in Settings.
