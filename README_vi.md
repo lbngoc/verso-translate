@@ -97,6 +97,7 @@ Bộ cài không cần quyền quản trị.
 
 - ⌨️ **Chọn, nhấn, đọc** — `Alt+Shift+Z` hiện tooltip nhỏ cạnh vùng chọn rồi lớn dần thành bản dịch
 - 🔊 **Nghe** — `Alt+Shift+S` đọc văn bản đã chọn mà không mở cửa sổ
+- 🧰 **Thanh công cụ khi chọn chữ** (đang thử nghiệm; macOS mặc định bật, Windows mặc định tắt) — chọn chữ bằng chuột, một thanh nhỏ có **Dịch** và **Nghe** hiện cạnh vùng chọn. Bật hoặc tắt ở **Cài đặt › Chung**
 - 🖼️ **Dịch một vùng màn hình** (tuỳ chọn) — `Alt+Shift+X` làm tối màn hình; kéo quanh chữ trong ảnh, video hay ứng dụng không chọn được chữ, chữ đọc được mở trong bảng dịch ngay cạnh để bạn sửa trước khi dịch. Mặc định tắt, bật ở **Cài đặt › Chung › Dịch màn hình**; ảnh chỉ nằm trong bộ nhớ
 - 🪟 **Bảng dịch** — bấm biểu tượng Dock, nhấn `Alt+Shift+T`, hoặc chọn trong menu trên thanh menu / khay để dịch văn bản bạn tự nhập; `Tab` đổi ngôn ngữ. Nút bánh răng trong bảng và popup mở Cài đặt
 - 🧭 **Dễ tìm** — biểu tượng Dock trên macOS (tuỳ chọn), biểu tượng thanh menu hoặc khay mở menu khi bấm, và phần Thiết lập hướng dẫn từng bước đầu tiên cùng quyền trên macOS

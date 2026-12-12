@@ -62,6 +62,8 @@ quarantine flag, and Accessibility is asked for as in step 3.
    [TROUBLESHOOTING.md](TROUBLESHOOTING.md)).
 4. Start Verso. The mark (two arrows) appears in the menu bar. Select some text in another app and press
    `Alt+Shift+Z`; the result appears next to the selection. `Alt+Shift+T` opens the quick panel.
+   Selecting text with the mouse also shows a small Translate and Listen bar (experimental, on by default;
+   turn it off in **Settings › General**).
    Verso keeps a Dock icon and a menu bar mark; clicking either opens it (turn the Dock icon off in
    **Settings › General** to keep only the menu bar mark).
 

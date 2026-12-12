@@ -5,6 +5,44 @@ the release tag, so a tag needs its section before it is pushed.
 
 ## Unreleased
 
+## 0.1.13 — 2026-12-12
+
+### Added
+
+- **A Translate and Listen bar next to your selection (experimental)** on macOS and Windows. It is on by
+  default on macOS; on Windows it is off until you turn it on.
+  Select text with the mouse and a small bar appears beside it; **Translate** opens the result in place,
+  **Listen** reads the text aloud. It is experimental: if something goes wrong, use **Report a Problem**
+  in the row. Switch it on or off in **Settings › General › Show Translate and Listen buttons when I select text**
+  (Setup's last step has the same switch). On macOS it needs the Accessibility permission. It never reads
+  the clipboard and stays away from password fields.
+  - Checked in: TextEdit, Safari, Notes, Chrome and Terminal on macOS; Notepad, Edge and Windows Terminal on
+    Windows. **Known limitation:** code editors built on Monaco (such as VS Code) do not report their
+    selection, so no bar appears there; the shortcuts still work. In Chrome the bar can miss the very first
+    selection after the browser starts.
+- **A dialog after a crash**: the next time Verso starts it says it stopped unexpectedly and offers to
+  open a prefilled issue. Nothing is sent unless you click **Report**, and the report never contains the
+  text you translated.
+
+### Changed
+
+- **Bigger Listen and Copy buttons** on the text cards of the popup and the panel (32 × 32), easier to hit.
+- **Translating a screen region works on a standard-resolution (1x) display** too.
+- **The panel no longer leaves its text field alone on screen** after your Mac wakes from sleep or the
+  panel's page stops responding.
+
+### Fixed
+
+- **Screen translate now reads Verso's own Settings window.** Before, a drag over Settings translated the
+  window behind it. Settings and Setup stay in the picture; the selection overlay and the panel do not.
+- **Settings no longer shows a permanent scroll bar**; the bar appears only while you scroll, like in the
+  popup and the panel.
+- **Settings can be dragged by its title area** on macOS.
+- **The Dock icon follows Settings and Setup** on macOS when "Show in Dock" is off: it appears while one of
+  them is open and goes away when the last one closes.
+- **Screen translate shows its hint** ("Drag over the text you want to translate") at once, even with the
+  pointer over a Verso window, and reads text noticeably sooner on a busy Mac.
+
 ## 0.1.12 — 2026-12-09
 
 Verso is now easy to find and to start: a Dock icon, a Setup that goes one step at a time, a guided

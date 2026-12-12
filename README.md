@@ -97,6 +97,7 @@ The Windows build is not code-signed yet. On "Windows protected your PC" choose 
 
 - ⌨️ **Select, press, read** — `Alt+Shift+Z` shows a small tooltip next to the selection that grows into the translation
 - 🔊 **Listen** — `Alt+Shift+S` reads the selection aloud without opening a window
+- 🧰 **Selection bar** (experimental; on by default on macOS, off by default on Windows) — select text with the mouse and a small bar with **Translate** and **Listen** appears beside it. Switch it on or off in **Settings › General**
 - 🖼️ **Translate a screen region** (optional) — `Alt+Shift+X` dims the screen; drag around text in an image, a video or an app that cannot be selected, and the text opens in the translation panel next to it, where you can correct it before it is translated. Off until you turn it on in **Settings › General › Screen translation**; the picture never leaves your computer's memory
 - 🪟 **Translation panel** — click the Dock icon, press `Alt+Shift+T`, or choose it in the menu bar or tray menu to translate text you type; `Tab` swaps the languages. A gear in the panel and popup opens Settings
 - 🧭 **Easy to find** — a Dock icon on macOS (optional), a menu bar or tray icon whose click opens the menu, and a Setup that guides the first steps and the macOS permission
