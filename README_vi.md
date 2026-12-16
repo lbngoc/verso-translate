@@ -95,12 +95,13 @@ Bộ cài không cần quyền quản trị.
 
 ### 🔥 Nổi bật
 
-- ⌨️ **Chọn, nhấn, đọc** — `Alt+Shift+Z` hiện tooltip nhỏ cạnh vùng chọn rồi lớn dần thành bản dịch
+- ⌨️ **Chọn, nhấn, đọc** — `Alt+Shift+Z` hiện tooltip nhỏ cạnh vùng chọn rồi lớn dần thành bản dịch. Khi chưa chọn gì, một bong bóng nhỏ **Chưa chọn văn bản · Gõ để dịch** mời bạn mở bảng dịch
 - 🔊 **Nghe** — `Alt+Shift+S` đọc văn bản đã chọn mà không mở cửa sổ
 - 🧰 **Thanh công cụ khi chọn chữ** (đang thử nghiệm; macOS mặc định bật, Windows mặc định tắt) — chọn chữ bằng chuột, một thanh nhỏ có **Dịch** và **Nghe** hiện cạnh vùng chọn. Bật hoặc tắt ở **Cài đặt › Chung**
 - 🖼️ **Dịch một vùng màn hình** (tuỳ chọn) — `Alt+Shift+X` làm tối màn hình; kéo quanh chữ trong ảnh, video hay ứng dụng không chọn được chữ, chữ đọc được mở trong bảng dịch ngay cạnh để bạn sửa trước khi dịch. Mặc định tắt, bật ở **Cài đặt › Chung › Dịch màn hình**; ảnh chỉ nằm trong bộ nhớ
 - 🪟 **Bảng dịch** — bấm biểu tượng Dock, nhấn `Alt+Shift+T`, hoặc chọn trong menu trên thanh menu / khay để dịch văn bản bạn tự nhập; `Tab` đổi ngôn ngữ. Nút bánh răng trong bảng và popup mở Cài đặt
 - 🧭 **Dễ tìm** — biểu tượng Dock trên macOS (tuỳ chọn), biểu tượng thanh menu hoặc khay mở menu khi bấm, và phần Thiết lập hướng dẫn từng bước đầu tiên cùng quyền trên macOS
+- 🕘 **Lịch sử, mặc định tắt** — lưu các bản dịch chỉ trên máy này, tìm lại, gắn sao yêu thích; văn bản đã dịch được trả lời ngay, từ đơn hiện nghĩa và ví dụ, văn bản đến 5.000 ký tự được dịch theo từng đoạn. Bật Lịch sử trong **Cài đặt › Chung**
 - 🔁 **Hai engine, tự chuyển khi lỗi** — Google Translate và Microsoft Translator (Bing); không cần tài khoản hay API key
 - 🎯 **Phím chuẩn trong popup và bảng dịch** — `Esc` để đóng, `⌘C` (Windows `Ctrl+C`) chép bản dịch khi không bôi đen chữ nào, `⌘−` `⌘=` `⌘0` đổi cỡ chữ
 - 🔄 **Tự cập nhật** — bản tải về được ký và xác minh, sau khi bạn đồng ý kiểm tra tự động
@@ -111,7 +112,7 @@ Bộ cài không cần quyền quản trị.
 - 🗣️ **Giao diện tiếng Anh hoặc tiếng Việt**
 - 🎨 **Chủ đề sáng/tối**, màu nhấn teal của Verso hoặc màu hệ thống
 - ⚙️ **Ghi phím tắt** — đổi mọi phím trong **Cài đặt › Phím tắt**; bản cập nhật không đổi phím bạn đã lưu
-- 📋 **Điền sẵn từ clipboard** — bật tuỳ chọn để mỗi lần mở bảng dịch, chữ mới trong clipboard được dán vào
+- 📋 **Điền sẵn từ clipboard** — bật sẵn cho bản cài mới: mỗi lần mở bảng dịch, chữ mới trong clipboard được dán vào; tắt ở bước cuối của Setup hoặc **Cài đặt › Phím tắt**. Chữ mà trình quản lý mật khẩu đánh dấu riêng tư không bao giờ được dán
 - 🐞 **Báo lỗi** từ khay hoặc Cài đặt, phần cuối log được điền sẵn vào form issue
 
 ### 🛡️ Quyền riêng tư

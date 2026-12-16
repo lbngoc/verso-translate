@@ -95,12 +95,13 @@ The Windows build is not code-signed yet. On "Windows protected your PC" choose 
 
 ### 🔥 Highlights
 
-- ⌨️ **Select, press, read** — `Alt+Shift+Z` shows a small tooltip next to the selection that grows into the translation
+- ⌨️ **Select, press, read** — `Alt+Shift+Z` shows a small tooltip next to the selection that grows into the translation. With nothing selected, a small **Nothing selected · Type text** bubble offers the translator instead
 - 🔊 **Listen** — `Alt+Shift+S` reads the selection aloud without opening a window
 - 🧰 **Selection bar** (experimental; on by default on macOS, off by default on Windows) — select text with the mouse and a small bar with **Translate** and **Listen** appears beside it. Switch it on or off in **Settings › General**
 - 🖼️ **Translate a screen region** (optional) — `Alt+Shift+X` dims the screen; drag around text in an image, a video or an app that cannot be selected, and the text opens in the translation panel next to it, where you can correct it before it is translated. Off until you turn it on in **Settings › General › Screen translation**; the picture never leaves your computer's memory
 - 🪟 **Translation panel** — click the Dock icon, press `Alt+Shift+T`, or choose it in the menu bar or tray menu to translate text you type; `Tab` swaps the languages. A gear in the panel and popup opens Settings
 - 🧭 **Easy to find** — a Dock icon on macOS (optional), a menu bar or tray icon whose click opens the menu, and a Setup that guides the first steps and the macOS permission
+- 🕘 **History, off by default** — keep your translations on this computer only, search them, star favorites; repeated texts are answered instantly, single words show meanings and examples, and texts up to 5,000 characters are translated in parts. Switch History on in **Settings › General**
 - 🔁 **Two engines, automatic fallback** — Google Translate and Microsoft Translator (Bing); no account or API key
 - 🎯 **Standard keys in the popup and panel** — `Esc` closes, `⌘C` (Windows `Ctrl+C`) copies the translation when nothing is selected, `⌘−` `⌘=` `⌘0` change the text size
 - 🔄 **Updates itself** — signed, verified downloads, once you agree to the automatic check
@@ -111,7 +112,7 @@ The Windows build is not code-signed yet. On "Windows protected your PC" choose 
 - 🗣️ **English or Vietnamese interface**
 - 🎨 **Light and dark themes**, with the Verso teal or the system accent
 - ⚙️ **Shortcut recorder** — change any shortcut in **Settings › Shortcuts**; updates never change a key you saved
-- 📋 **Clipboard prefill** — opt in to paste new clipboard text into the panel each time it opens
+- 📋 **Clipboard prefill** — on by default for new installs: new clipboard text is pasted into the panel each time it opens; turn it off in Setup's last step or **Settings › Shortcuts**. Text that password managers mark as private is never pasted
 - 🐞 **Report a problem** from the tray or Settings, with the log tail prefilled into the issue form
 
 ### 🛡️ Privacy

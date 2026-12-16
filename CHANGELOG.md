@@ -5,6 +5,37 @@ the release tag, so a tag needs its section before it is pushed.
 
 ## Unreleased
 
+## 0.1.14 — 2026-12-16
+
+### Fixed
+
+- **Google translations work again on networks where Google refused them** ("The translation service is
+  refusing requests from your network"). Verso now knows several ways to reach Google and moves to the next
+  one at once when one is refused.
+- **Windows: Translate and Listen read the app you are working in.** Before, after a translation in one app,
+  the shortcut could switch back to that app and find nothing selected (VS Code, Excel…). Excel and other
+  Office programs also get more time to copy a selected cell.
+- **Windows: Translate works in more places**: Command Prompt and PowerShell, the Run box and the taskbar
+  search box (when the search box leaves no room, the panel shows the translation). The Translate and Listen
+  buttons also appear in classic text boxes such as the old Notepad.
+- **Terminals: Translate works again on text selected in Terminal, iTerm2 and Rex**, and the Translate and
+  Listen buttons appear there too.
+- **Windows: the "Translating…" notice is no longer cut off** at the bottom.
+- **Run Setup Again opens Setup on the first try**, and Setup's window is shorter.
+
+### Changed
+
+- **With nothing selected, Translate shows a small "Nothing selected" bubble** with a **Type text** button
+  instead of opening the panel by surprise (press the shortcut again to open the panel). While the selection
+  is still being read it says "Reading the selection…".
+- **The translator pastes newly copied text when it opens**: on by default for new installs; turn it off in
+  Setup's last step or **Settings › Shortcuts**. Text that password managers mark as private is never pasted,
+  and the panel says "Pasted from the clipboard" when it did.
+- **Setup's last step keeps its picture**, and the Translate and Listen buttons stay out of its "Try it now"
+  step.
+- **Update checks also download a small settings file for the Google route** from the same place as the
+  update itself; it holds no information about you (see the privacy notes).
+
 ## 0.1.13 — 2026-12-12
 
 ### Added

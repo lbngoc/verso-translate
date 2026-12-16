@@ -62,6 +62,8 @@ text, no selection, no clipboard content, no settings and no identifier. GitHub 
 public download (an IP address and a user agent), under its own policy:
 <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>.
 
+When update checks are on, or when you choose **Check now**, Verso also downloads a small file from the same place with the current settings for its Google route; it holds no information about you.
+
 **Check now** in Settings asks even when the automatic checks are off, because you asked for it.
 
 An offered update is downloaded only when you press **Install**. The download is verified against the
