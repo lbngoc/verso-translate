@@ -1,0 +1,14 @@
+Verso Translate landing page: third-party material
+
+Music in the videos
+  "Happy Vibes" by Ruskerdax, https://opengameart.org/content/happy-vibes
+  Licence: CC0 1.0 (public domain), https://creativecommons.org/publicdomain/zero/1.0/
+  Shortened, faded and made quieter.
+
+Fonts
+  Gentium Book Plus, Copyright (c) 2003-2022 SIL International, with Reserved Font Names "Gentium" and "SIL"
+  Licence: SIL Open Font License 1.1, see fonts/OFL-Gentium.txt
+  Be Vietnam Pro, Copyright 2021 The Be Vietnam Pro Project Authors
+  Licence: SIL Open Font License 1.1, see fonts/OFL-BeVietnamPro.txt
+
+The articles, posters and pictures shown on the page and in the videos were made for Verso.
