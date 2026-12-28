@@ -1,0 +1,33 @@
+name: Idea or feature request / Ý tưởng, tính năng mới
+description: Tell us what would make Verso better for you. / Bạn muốn Verso có thêm hoặc làm tốt hơn điều gì?
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Write in English or Vietnamese, in your own words. Please leave out private text.
+        Cảm ơn bạn đã góp ý! Viết bằng tiếng Việt hay tiếng Anh đều được. Vui lòng không ghi nội dung riêng tư.
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like Verso to do? / Bạn muốn Verso làm gì?
+      placeholder: |
+        For example: translate a whole PDF page at once.
+        Ví dụ: dịch cả một trang PDF cùng lúc.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: When would it help you? / Khi nào bạn cần đến nó?
+      description: What you do today, and what is slow or awkward about it. / Hiện bạn đang làm thế nào, và chỗ nào chậm hoặc bất tiện.
+  - type: dropdown
+    id: os
+    attributes:
+      label: Where do you use Verso? / Bạn dùng Verso trên máy nào?
+      options:
+        - Both macOS and Windows / Cả hai
+        - macOS
+        - Windows
+    validations:
+      required: true
