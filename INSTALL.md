@@ -1,16 +1,16 @@
 # Installing Verso
 
-Written for **Verso 0.1.9** (macOS 13 or later; Windows 10 or 11, 64-bit). The macOS build is signed with
+Written for **Verso 0.1.15** (macOS 13 or later; Windows 10 or 11, 64-bit). The macOS build is signed with
 Verso's own (self-signed) certificate but not notarized, and the Windows build is unsigned, so both systems ask for one confirmation on the first
 launch; the steps below cover it.
 
-Take the installer from the [latest release](../../releases/latest) page. The file names carry the version:
+Take the installer from the [latest release](../../releases/latest) page:
 
 | System | File |
 |---|---|
-| macOS, Apple Silicon (M1 and later) | `Verso_0.1.5_aarch64.dmg` |
-| macOS, Intel | `Verso_0.1.5_x64.dmg` |
-| Windows, 64-bit | `Verso_0.1.5_x64-setup.exe` |
+| macOS, Apple Silicon (M1 and later) | `Verso_aarch64.dmg` |
+| macOS, Intel | `Verso_x64.dmg` |
+| Windows, 64-bit | `Verso_x64-setup.exe` |
 
 ## Homebrew (macOS)
 
@@ -28,13 +28,13 @@ Each release lists the SHA-256 of every file in `SHA256SUMS.txt`.
 macOS:
 
 ```sh
-shasum -a 256 Verso_0.1.5_aarch64.dmg
+shasum -a 256 Verso_aarch64.dmg
 ```
 
 Windows (PowerShell):
 
 ```powershell
-Get-FileHash .\Verso_0.1.5_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Verso_x64-setup.exe -Algorithm SHA256
 ```
 
 The value must match the line for that file in `SHA256SUMS.txt`. If it does not, download the file again
@@ -57,21 +57,24 @@ quarantine flag, and Accessibility is asked for as in step 3.
 3. Verso asks for the **Accessibility** permission the first time it needs to read a selection. Grant it in
    **System Settings › Privacy & Security › Accessibility** (switch Verso on; the first time, confirm with
    your password). Without it, translating a selection cannot read the text; the quick panel still works.
-   If Verso is listed and switched on but still asks after an update, choose **Reset and grant again** in
+   macOS 27 calls it **Device Control and Data Access**. From macOS 27.3 it is **System & App Protection
+   Override**: add Verso with **+** and choose **Override System Protections**
+   ([watch the steps](https://apps.ngoclb.com/verso-translate/#mac27)).
+   If Verso is listed and switched on but still asks after an update, choose **Reset and Grant Again** in
    its setup window and switch Verso on in the list that opens (see
    [TROUBLESHOOTING.md](TROUBLESHOOTING.md)).
 4. Start Verso. The mark (two arrows) appears in the menu bar. Select some text in another app and press
    `Alt+Shift+Z`; the result appears next to the selection. `Alt+Shift+T` opens the quick panel.
    Selecting text with the mouse also shows a small Translate and Listen bar (experimental, on by default;
    turn it off in **Settings › General**).
-   Verso keeps a Dock icon and a menu bar mark; clicking either opens it (turn the Dock icon off in
-   **Settings › General** to keep only the menu bar mark).
+   Verso keeps a Dock icon, which opens the panel, and a menu bar mark, which opens the menu (turn the Dock
+   icon off in **Settings › General** to keep only the menu bar mark).
 
 Verso starts with the system at login only if **Launch at login** is enabled in Settings.
 
 ## Windows
 
-1. Run `Verso_0.1.5_x64-setup.exe`.
+1. Run `Verso_x64-setup.exe`.
 2. Windows SmartScreen shows "Windows protected your PC" because the build is unsigned. Choose **More
    info**, then **Run anyway**. The installer needs no administrator rights and installs for the current
    user.
@@ -87,18 +90,20 @@ To remove Verso, use **Settings › Apps › Installed apps › Verso › Uninst
 
 The first launch guides you one step at a time (the step number is shown at the top):
 
-1. **Welcome** — what Verso does, in three pictures.
-2. **Services** — choose which services may receive your text (Google and Microsoft are both on by default;
+1. **Language and look** — the language Verso speaks to you, the language to translate into, and the theme.
+2. **Welcome** — what Verso does, in three pictures.
+3. **Services** — choose which services may receive your text (Google and Microsoft are both on by default;
    at least one must stay on).
-3. **Permission** (macOS) — a picture shows what macOS will ask. **Open System Settings** opens the
-   Accessibility list and turns this window into a small guide beside it; switch Verso on and the guide
-   disappears by itself.
-4. **Try it now** — press your translate shortcut to translate a sample sentence.
-5. **Ready** — a picture of where Verso lives (the Dock and the menu bar on macOS; the tray on Windows),
-   then **Theme**, **Check for updates automatically** (on, with a line about the request) and **Open Verso
-   at login**.
+4. **Permission** (macOS) — a picture shows what macOS will ask. **Open System Settings** opens the
+   right list and turns this window into a small guide beside it; switch Verso on (macOS 27.3 and later: add it
+   with **+**) and the guide disappears by itself.
+5. **Translate text on the screen** — optional, and off until you turn it on.
+6. **Try it now** — press your translate shortcut to translate a sample sentence.
+7. **Ready** — a picture of where Verso lives (the Dock and the menu bar on macOS; the tray on Windows),
+   then a few switches: automatic update checks, opening Verso at login, pasting new clipboard text into the
+   panel, and the selection bar.
 
-**Start translating** opens the translation panel. If the permission is still missing, a sheet lists what
+**Start** opens the translation panel. If the permission is still missing, a sheet lists what
 will not work yet and lets you grant it or continue anyway. Everything can be changed later in
 **Settings** (the gear in the panel, the app menu, or the tray menu), and **Settings › About › Run Setup
 Again** repeats the introduction.
@@ -114,8 +119,9 @@ the panel.
 Shortcuts can be changed in **Settings › Shortcuts**: click a field and type the combination (macOS shows
 `⌥⇧Z`), ↺ restores the default (the new defaults: Translate `⌥⇧Z`, Listen `⌥⇧S`, panel `⌥⇧T`; saved keys are never changed by an update) and ⌫ clears it. The three actions are Translate selection, Listen to selection
 and Quick panel. On macOS a global shortcut needs no permission beyond Accessibility; if another app owns
-the combination, Verso says so and asks for another. The same card has an off-by-default option to paste
-new clipboard text into the panel each time it opens.
+the combination, Verso says so and asks for another. The same card has the option to paste
+new clipboard text into the panel each time it opens: on for new installs, and text that password managers mark
+as private is never pasted.
 
 ## Screen translation (optional)
 
