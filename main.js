@@ -27,32 +27,59 @@
   });
   system.addEventListener("change", paint);
   paint();
-  if (root.dataset.os === "win") {
-    document.querySelectorAll("kbd.alt").forEach((k) => (k.textContent = "Alt"));
-    document.querySelectorAll("kbd.shift").forEach((k) => (k.textContent = "Shift"));
-  }
-
   // The story: one frame stays in place and moves to the step being read. Without this script, with
   // reduced motion or on a phone, every step shows its own picture instead (style.css).
   const steps = [...document.querySelectorAll(".step")];
   const cam = document.createElement("span");
   cam.className = "cam";
-  steps.forEach((s) => cam.append(...[...s.querySelectorAll(".shot")].map((n) => n.cloneNode(true))));
+  steps.forEach((s, i) =>
+    s.querySelectorAll(".shot").forEach((n) => {
+      const copy = n.cloneNode(true);
+      copy.dataset.step = i;
+      cam.append(copy);
+    }),
+  );
   document.querySelector(".stage").append(cam);
   const shots = [...cam.children];
   const show = (i) => {
     steps.forEach((s, n) => s.classList.toggle("on", n === i));
     // Every picture takes the current view, so the frame pans and zooms as one while they cross-fade.
-    shots.forEach((s, n) => {
-      const from = shots[i].getAttribute("data-view");
-      s.style.cssText = from;
-      s.classList.toggle("on", n === i);
+    const now = shots.find((s) => +s.dataset.step === i && s.classList.contains(root.dataset.os));
+    shots.forEach((s) => {
+      s.style.cssText = now.getAttribute("data-view");
+      s.classList.toggle("on", +s.dataset.step === i);
     });
   };
   shots.forEach((s) => s.setAttribute("data-view", s.getAttribute("style")));
   root.classList.add("js");
-  show(0);
-  const seen = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && show(steps.indexOf(e.target))), {
+
+  // Mac or Windows: the pictures of the other system are fetched only when it is asked for.
+  let reading = 0;
+  const choose = () => {
+    const os = root.dataset.os;
+    document.querySelectorAll(`.shot.${os} img[data-src]`).forEach((i) => {
+      i.src = i.dataset.src;
+      delete i.dataset.src;
+    });
+    document.querySelectorAll("[data-os-set]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.osSet === os));
+    document.querySelectorAll("video").forEach((v) => {
+      v.pause();
+      // The poster of a film is fetched only where the film is shown.
+      if (!v.closest(os === "mac" ? ".win" : ".mac")) v.poster = v.dataset.poster;
+    });
+    show(reading);
+  };
+  document.querySelectorAll("[data-os-set]").forEach((b) =>
+    b.addEventListener("click", () => {
+      root.dataset.os = b.dataset.osSet;
+      try {
+        localStorage.setItem("os", root.dataset.os);
+      } catch {}
+      choose();
+    }),
+  );
+  choose();
+  const seen = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && show((reading = steps.indexOf(e.target)))), {
     rootMargin: "-50% 0px -49% 0px",
   });
   steps.forEach((s) => seen.observe(s));

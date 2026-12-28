@@ -53,6 +53,9 @@ kbd.alt,kbd.shift{font-family:-apple-system,"Segoe UI",sans-serif}
 .lead{font-size:1.2rem;color:#d5ebe4;margin-top:20px;max-width:32em;text-wrap:pretty}
 .cta{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:30px}
 .btn{display:inline-flex;align-items:center;gap:10px;background:var(--coral);color:#2b0f04;font-weight:800;text-decoration:none;padding:15px 26px;border-radius:14px}.btn:hover{background:#ffa07a}
+.oses{display:inline-flex;margin-top:18px;border:1px solid #ffffff55;border-radius:99px;padding:3px}
+.oses button{display:flex;align-items:center;gap:8px;border:0;background:none;color:#fff;border-radius:99px;height:38px;padding:0 16px;font-size:.9rem;font-weight:600}
+.oses button[aria-pressed=true]{background:#fff;color:var(--teal)}
 .more{color:#fff}.req{font-size:.92rem;color:#b9d8cf;margin-top:14px}
 [data-os=win] .mac,[data-os=mac] .win{display:none!important}
 .story{background:var(--tint);padding-block:clamp(56px,8vw,110px) clamp(40px,6vw,72px)}
@@ -74,7 +77,7 @@ ol{list-style:none}.stage{display:none}
 .moves{margin-top:30px}.moves div{display:flex;align-items:center;gap:20px;padding:12px 0;border-top:1px solid var(--line)}.moves dt{flex:none;width:10.5em}
 .todo{list-style:decimal;margin:24px 0 0;padding-left:1.4em;max-width:34em}.todo li{padding:7px 0 7px 6px}.todo li::marker{font-weight:800;color:var(--link)}
 #mac27{border-bottom:1px solid var(--line)}
-.phone video{display:block;width:100%;max-width:340px;height:auto;aspect-ratio:9/16;margin:auto;border-radius:26px;background:var(--teal)}
+.phone video{background:var(--teal) center/cover;display:block;width:100%;max-width:340px;height:auto;aspect-ratio:9/16;margin:auto;border-radius:26px}
 .extra{background:var(--tint)}.extra .wrap{padding-block:clamp(48px,7vw,96px)}
 .extra dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,80px);margin-top:30px}
 .extra .i{color:var(--link)}.extra dl div{border-top:1px solid var(--line);padding:22px 0 26px}.extra dt{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem}.extra dd{color:var(--soft);margin-top:6px}.extra kbd{font-size:.8em}
