@@ -30,10 +30,13 @@ does not expose its selection that way, Verso may copy it with a simulated copy,
 the previous clipboard contents back. If some rich formats cannot be restored, the popup says so. Verso does
 not keep a clipboard history and does not send the clipboard anywhere else.
 
-**Copy** in the popup and the panel writes the translation to the clipboard. With the clipboard prefill option on
-(off by default), Verso reads the clipboard once each time the translation panel opens and pastes new text into
-it; it keeps only a fingerprint of the last pasted text in memory, to avoid pasting it twice. Those are the only
-other clipboard uses.
+**Copy** in the popup and the panel writes the translation to the clipboard. With **When the panel
+opens, paste new clipboard text and translate** on, Verso reads the clipboard once each time the translation panel
+opens. New text is pasted into the panel and translated, so it goes to the translation service like text you
+type. Text that a password manager marks as private is never pasted. Verso keeps only a fingerprint of the last
+pasted text in memory, to avoid pasting it twice. The option is on for new installs, and stays off if you updated
+from a version that did not have it on; turn it on or off in **Settings › Shortcuts**. Those are the only other
+clipboard uses.
 
 ## The screen
 
@@ -55,8 +58,17 @@ notice off). Verso reads it only when you use Translate Screen.
   ids, counts, timings and error kinds. Translated text and request URLs are never written at that level;
   the debug level can include redacted request URLs, never the text itself.
 
-Verso stores no history of translations. Uninstalling removes the application; the settings and log files
-above can be deleted by hand.
+- History, only if you turn it on (**Settings › General › Keep a History of Translations**, off by default):
+  `~/Library/Application Support/app.versotranslate/history.sqlite` (macOS) or
+  `%APPDATA%\app.versotranslate\history.sqlite` (Windows). It holds the texts you translated and their
+  translations, up to 5,000 plus the ones you star, and is never sent anywhere. You can delete one entry or clear
+  everything. Turning History off asks whether to keep or delete what was saved.
+
+While History is off, no translation is written to disk. To answer a repeated text at once, Verso keeps up to 500
+recent results in memory, for at most 7 days and only until you quit. While History is on, these results are also
+kept in the history file, for the same 7 days.
+
+Uninstalling removes the application; the settings, log and history files above can be deleted by hand.
 
 ## The website
 
@@ -82,11 +94,11 @@ text, no selection, no clipboard content, no settings and no identifier. GitHub 
 public download (an IP address and a user agent), under its own policy:
 <https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement>.
 
-When update checks are on, or when you choose **Check now**, Verso reads the Google route settings from that same file, so there is no second request; they hold no information about you.
+When update checks are on, or when you choose **Check for Updates…**, Verso reads the Google route settings from that same file, so there is no second request; they hold no information about you.
 
-**Check now** in Settings asks even when the automatic checks are off, because you asked for it.
+**Check for Updates…** in Settings asks even when the automatic checks are off, because you asked for it.
 
-An offered update is downloaded only when you press **Install**. The download is verified against the
+An offered update is downloaded only when you choose **Install Now** or **Install on Quit**. The download is verified against the
 public key built into the app, and only a matching, newer, signed release is applied; a failed check
 leaves the installed version untouched.
 
