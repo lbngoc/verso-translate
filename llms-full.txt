@@ -1,0 +1,135 @@
+# Verso (Verso Translate)
+
+> Verso is a free desktop translator for macOS and Windows. Select text in any app, press a shortcut, and the translation appears beside the selection. It also reads text inside pictures on the screen. No account and no API key.
+
+This file is the whole product description in plain text, for AI agents and assistants. It describes Verso 0.1.15 (2026-12-28). For the current version, see https://github.com/lbngoc/verso-translate/releases/latest
+
+## Key facts
+
+- Name: Verso, also called Verso Translate
+- Type: desktop app that lives in the menu bar (macOS) or the notification area (Windows)
+- Price: free
+- Systems: macOS 13 or later (Apple silicon and Intel); Windows 10 or 11, 64-bit. There is no Linux, phone or browser-extension version.
+- App language: English and Vietnamese
+- Translation services: Google Translate and Microsoft Translator. If one fails, the other takes over.
+- Needs an internet connection to translate. A text translated before can be answered from memory, even offline.
+- Installer size: under 5 MB
+- Author: Ngoc Luong
+- GitHub: https://github.com/lbngoc/verso-translate (documents, downloads and issue forms)
+- Website: https://apps.ngoclb.com/verso-translate/ (English), https://apps.ngoclb.com/verso-translate/vi/ (Vietnamese)
+
+## Download and install
+
+These links always give the latest version:
+
+- macOS, Apple silicon (M1 or later): https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_aarch64.dmg
+- macOS, Intel: https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_x64.dmg
+- Windows, 64-bit: https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_x64-setup.exe
+- SHA-256 checksums: https://github.com/lbngoc/verso-translate/releases/latest/download/SHA256SUMS.txt
+
+With Homebrew on macOS:
+
+```sh
+brew install --cask lbngoc/tap/verso
+```
+
+### First launch on macOS
+
+Verso is not notarized by Apple, so macOS blocks the first launch of a downloaded copy. The Homebrew install does not show this warning.
+
+1. Open the .dmg and drag Verso into Applications.
+2. Open Verso. When macOS says it could not verify the app, click Done (not Move to Trash).
+3. Open System Settings › Privacy & Security, scroll to Security and click Open Anyway. The button is offered for about an hour after the blocked attempt.
+4. Follow Setup. It asks for the Accessibility permission, which Verso needs to read the text you select.
+
+The Accessibility permission has other names on newer systems:
+
+- macOS 27.0 to 27.2: Device Control and Data Access. Switch Verso on.
+- macOS 27.3 and later: System & App Protection Override. Add Verso with the + button and choose Override System Protections. Video of the steps: https://apps.ngoclb.com/verso-translate/#mac27
+
+### First launch on Windows
+
+The installer is not code-signed yet, so SmartScreen shows "Windows protected your PC". Choose More info, then Run anyway. No administrator rights are needed.
+
+## What it does
+
+- Translate a selection: select text in a browser, an email, a PDF or any app that lets you select text, then press the shortcut. The translation opens just below the selection.
+- Selection bar: a small Translate and Listen bar appears beside text selected with the mouse. On by default on macOS; on Windows, turn it on in Settings.
+- Listen: hear the selected text read aloud, without opening a window.
+- Word details: meanings by part of speech, examples and synonyms for a word or short phrase, when the service has them.
+- Translate Screen: draw a box around text in a picture, video or app that does not allow selecting. Verso reads the text on your computer, lets you correct it, then translates it. Off until you turn it on in Settings. On macOS it needs macOS 14 or later and the Screen Recording permission. On Windows it needs an installed language with text recognition.
+- Panel: open it to type or paste up to 5,000 characters. Long texts are translated in parts that appear as they finish.
+- History: search, star, copy and delete earlier translations. Off until you turn it on, and kept only on your computer.
+- Updates: Verso checks for new versions if you allow it, and installs one only when you choose to.
+
+## Default shortcuts
+
+All of them can be changed in Settings › Shortcuts.
+
+| Action | macOS | Windows |
+| :-- | :-- | :-- |
+| Translate the selection | Option+Shift+Z | Alt+Shift+Z |
+| Listen to the selection | Option+Shift+S | Alt+Shift+S |
+| Open the panel and type | Option+Shift+T | Alt+Shift+T |
+| Translate part of the screen (when turned on) | Option+Shift+X | Alt+Shift+X |
+
+## Languages
+
+Verso lists 171 languages. Some are offered by only one of the two services.
+
+Afrikaans, Albanian, Amharic, Arabic, Armenian, Assamese, Aymara, Azerbaijani, Bambara, Bashkir, Basque, Belarusian, Bengali, Bhojpuri, Bosnian, Breton, Bulgarian, Cantonese, Catalan, Cebuano, Cherokee, Chichewa, Chinese (Literary), Chinese (Simplified), Chinese (Traditional), Chuvash, Corsican, Croatian, Czech, Danish, Dari, Dhivehi, Dogri, Dutch, Dzongkha, Eastern Mari, English, Esperanto, Estonian, Ewe, Faroese, Fijian, Filipino, Finnish, French, French (Canadian), Frisian, Galician, Georgian, German, Greek, Greenlandic, Guarani, Gujarati, Haitian Creole, Hausa, Hawaiian, Hebrew, Hill Mari, Hindi, Hmong, Hmong Daw, Hungarian, Icelandic, Igbo, Ilocano, Indonesian, Interlingue, Inuinnaqtun, Inuktitut, Inuktitut (Latin), Irish, Italian, Japanese, Javanese, Kannada, Kazakh, Khmer, Kinyarwanda, Klingon, Klingon (pIqaD), Konkani, Korean, Krio, Kurdish (Central), Kurdish (Northern), Kyrgyz, Lao, Latin, Latvian, Lingala, Lithuanian, Luganda, Luxembourgish, Macedonian, Maithili, Malagasy, Malay, Malayalam, Maltese, Maori, Marathi, Meiteilon, Mizo, Mongolian, Mongolian (Traditional), Myanmar, Nepali, Norwegian, Occitan, Odia, Oromo, Papiamento, Pashto, Persian, Polish, Portuguese (Brazilian), Portuguese (European), Punjabi, Quechua, Querétaro Otomi, Romanian, Romansh, Russian, Samoan, Sanskrit, Scots Gaelic, Sepedi, Serbian (Cyrillic), Serbian (Latin), Sesotho, Setswana, Shona, Sindhi, Sinhala, Slovak, Slovenian, Somali, Spanish, Sundanese, Swahili, Swedish, Tahitian, Tajik, Tamil, Tatar, Telugu, Thai, Tibetan, Tigrinya, Tongan, Tsonga, Turkish, Turkmen, Twi, Udmurt, Ukrainian, Upper Sorbian, Urdu, Uyghur, Uzbek, Vietnamese, Volapük, Welsh, Wolof, Xhosa, Yakut, Yiddish, Yoruba, Yucatec Maya, Zulu.
+
+## Privacy
+
+- The app has no account, no analytics and no telemetry.
+- The text you ask it to translate goes only to the translation service that answers: Google (translate.googleapis.com) or Microsoft (www.bing.com). If the first one fails, the text is sent to the second. Either can be turned off in Settings, and Verso then never contacts it.
+- Pictures taken by Translate Screen are read in memory on your computer. They are never saved or sent.
+- History stays on your computer and is off by default.
+- Update checks are optional. They download one public file from GitHub and carry no text and no identifier.
+- The website, not the app, uses Google Analytics to count visits and clicks.
+- Full page: https://github.com/lbngoc/verso-translate/blob/main/PRIVACY.md
+
+## Common questions
+
+### Is Verso free?
+
+Yes. There is no account to create and no API key to find.
+
+### Does Verso work offline?
+
+Not for new translations: they need Google Translate or Microsoft Translator. Reading text from a picture happens on your computer.
+
+### The shortcut does nothing. What should I check?
+
+1. Verso is running: its two-arrow mark is in the menu bar or the notification area.
+2. No other app uses the same shortcut. Change it in Settings › Shortcuts.
+3. On macOS, the Accessibility permission is on for Verso. If it is on but Verso still asks, choose Reset and Grant Again in Verso's setup window.
+
+### It says no text was selected. Why?
+
+Password fields and some apps never share their selection. Type or paste the text into the panel, or use Translate Screen.
+
+### It says the translation service is busy. What can I do?
+
+The service is limiting requests for a while. Wait a minute, or put the other service first in Settings › Engines.
+
+### How do I remove Verso?
+
+On macOS, quit Verso and move it from Applications to the Trash. On Windows, use Settings › Apps › Installed apps › Verso › Uninstall.
+
+## Tiếng Việt
+
+Verso là ứng dụng dịch miễn phí cho macOS và Windows. Bôi đen chữ trong ứng dụng bất kỳ, bấm phím tắt (Option+Shift+Z trên Mac, Alt+Shift+Z trên Windows) là bản dịch hiện ngay bên cạnh. Verso còn dịch được chữ trong ảnh trên màn hình, đọc thành tiếng, tra nghĩa của từ và lưu lịch sử ngay trên máy. Không cần tài khoản, không cần API key. Giao diện có tiếng Việt và tiếng Anh.
+
+- Trang tiếng Việt: https://apps.ngoclb.com/verso-translate/vi/
+- Hướng dẫn trên GitHub: https://github.com/lbngoc/verso-translate/blob/main/README_vi.md
+
+## Links
+
+- Install guide: https://github.com/lbngoc/verso-translate/blob/main/INSTALL.md
+- Troubleshooting: https://github.com/lbngoc/verso-translate/blob/main/TROUBLESHOOTING.md
+- Changelog: https://github.com/lbngoc/verso-translate/blob/main/CHANGELOG.md
+- Terms: https://github.com/lbngoc/verso-translate/blob/main/TERMS.md
+- Report a problem: https://github.com/lbngoc/verso-translate/issues/new?template=bug_report.yml
+- Suggest a feature: https://github.com/lbngoc/verso-translate/issues/new?template=feature_request.yml
+- Report a security problem: https://github.com/lbngoc/verso-translate/blob/main/SECURITY.md
