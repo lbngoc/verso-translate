@@ -16,6 +16,13 @@
 <link rel="stylesheet" href="../style.css">
 <script>(function(d){var s;try{s=localStorage}catch(e){}
 var m=s&&s.getItem('theme');if(m)d.dataset.theme=m;var o=s&&s.getItem('os');d.dataset.os=o==='win'||o==='mac'?o:/Win/.test(navigator.platform||navigator.userAgent)?'win':'mac'})(document.documentElement)</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+if(!window.moved)(function(d){var c={allow_google_signals:false,allow_ad_personalization_signals:false};
+try{var f=sessionStorage.getItem('from');if(f!==null){sessionStorage.removeItem('from');Object.defineProperty(d,'referrer',{get:function(){return f}})}}catch(e){}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+gtag('consent','default',{analytics_storage:'denied',region:'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH'.split(' ')});
+gtag('js',new Date());gtag('config','G-V0QRNSF1Y6',c);
+if(location.hostname=='apps.ngoclb.com'){var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-V0QRNSF1Y6';d.head.append(s)}})(document)</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Verso", "alternateName": "Verso Translate", "url": "https://apps.ngoclb.com/verso-translate/vi/", "description": "Bôi đen chữ, bấm phím tắt là có bản dịch ngay bên cạnh. Verso dịch web, PDF, cả chữ trong ảnh. Miễn phí, có tiếng Việt, không cần tài khoản.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS 13+, Windows 10, Windows 11", "inLanguage": ["en", "vi"], "image": "https://apps.ngoclb.com/verso-translate/img/og-vi.jpg", "downloadUrl": "https://apps.ngoclb.com/verso-translate/vi/#download", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "inLanguage": "vi", "mainEntity": [{"@type": "Question", "name": "Dùng Verso có mất tiền không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Cũng không phải tạo tài khoản hay xin mã API."}}, {"@type": "Question", "name": "Mac không cho mở Verso?", "acceptedAnswer": {"@type": "Answer", "text": "Verso chưa qua bước xác nhận của Apple nên lần đầu mở sẽ bị macOS chặn. Bạn bấm Done , vào System Settings › Privacy & Security , kéo xuống mục Security rồi bấm Open Anyway . Chỉ phải làm một lần."}}, {"@type": "Question", "name": "Windows báo “Windows protected your PC”?", "acceptedAnswer": {"@type": "Answer", "text": "Do file cài chưa có chữ ký số nên Windows hỏi lại cho chắc. Bấm More info rồi Run anyway là cài được, không cần quyền admin."}}, {"@type": "Question", "name": "Sao macOS lại hỏi quyền?", "acceptedAnswer": {"@type": "Answer", "text": "Có quyền Trợ năng thì Verso mới đọc được chữ bạn bôi đen. Quyền ghi màn hình chỉ cần khi bạn muốn dịch chữ trong ảnh. Lần đầu mở, Verso sẽ chỉ bạn từng bước. Máy chạy macOS 27? Xem video hướng dẫn ."}}]}]}</script>
 </head>
 <body>
@@ -24,9 +31,9 @@ var m=s&&s.getItem('theme');if(m)d.dataset.theme=m;var o=s&&s.getItem('os');d.da
 <header>
 <nav class="wrap">
 <a class="logo" href="#top"><img src="../img/icon.webp" width="36" height="36" alt="">Verso</a>
-<span class="links"><a href="#how"><svg class="i " aria-hidden="true"><use href="#i-hand"/></svg>Cách dùng</a><a href="#video"><svg class="i " aria-hidden="true"><use href="#i-play"/></svg>Video</a><a href="#privacy"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>Riêng tư</a><a href="#feedback"><svg class="i " aria-hidden="true"><use href="#i-chat"/></svg>Góp ý</a></span>
+<span class="links"><a href="#how" data-ev="nav_click" data-label="how"><svg class="i " aria-hidden="true"><use href="#i-hand"/></svg>Cách dùng</a><a href="#video" data-ev="nav_click" data-label="video"><svg class="i " aria-hidden="true"><use href="#i-play"/></svg>Video</a><a href="#privacy" data-ev="nav_click" data-label="privacy"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>Riêng tư</a><a href="#feedback" data-ev="nav_click" data-label="feedback"><svg class="i " aria-hidden="true"><use href="#i-chat"/></svg>Góp ý</a></span>
 <button type="button" id="theme" aria-label="Dark mode"><svg class="i to-dark" aria-hidden="true"><use href="#i-moon"/></svg><svg class="i to-light" aria-hidden="true"><use href="#i-sun"/></svg></button>
-<span class="lang" role="group" aria-label="Ngôn ngữ"><a href="./" hreflang="vi" data-set="vi" aria-label="Tiếng Việt" aria-current="true">VI</a><a href="../" hreflang="en" data-set="en" aria-label="English">EN</a></span>
+<span class="lang" role="group" aria-label="Ngôn ngữ"><a href="./" hreflang="vi" data-set="vi" data-ev="language_click" data-label="vi" aria-label="Tiếng Việt" aria-current="true">VI</a><a href="../" hreflang="en" data-set="en" data-ev="language_click" data-label="en" aria-label="English">EN</a></span>
 </nav>
 </header>
 <main id="top">
@@ -35,9 +42,9 @@ var m=s&&s.getItem('theme');if(m)d.dataset.theme=m;var o=s&&s.getItem('os');d.da
 <p class="entry"><b>ver·so</b> <span class="ipa">/ˈvɜː.səʊ/</span> <i>danh từ</i><span class="def">Mặt sau của một trang sách. Ở đây là mặt tiếng Việt của mọi thứ bạn đọc.</span></p>
 <h1>Đọc tới đâu, dịch tới đó</h1>
 <p class="lead">Bôi đen chữ, bấm phím tắt là có bản dịch ngay bên cạnh. Verso miễn phí, dùng được trên cả Mac và Windows.</p>
-<p class="cta"><a class="btn mac" href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_aarch64.dmg"><svg class="i " aria-hidden="true"><use href="#i-down"/></svg>Tải cho Mac</a><a class="btn win" href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_x64-setup.exe"><svg class="i " aria-hidden="true"><use href="#i-down"/></svg>Tải cho Windows</a><a class="more" href="#download">Xem các bản khác</a></p>
+<p class="cta"><a class="btn mac" href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_aarch64.dmg" data-ev="download_click" data-label="Verso_aarch64.dmg"><svg class="i " aria-hidden="true"><use href="#i-down"/></svg>Tải cho Mac</a><a class="btn win" href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_x64-setup.exe" data-ev="download_click" data-label="Verso_x64-setup.exe"><svg class="i " aria-hidden="true"><use href="#i-down"/></svg>Tải cho Windows</a><a class="more" href="#download" data-ev="nav_click" data-label="download">Xem các bản khác</a></p>
 <p class="req mac">Cho Mac chip Apple, macOS 13 trở lên</p><p class="req win">Cho Windows 10 và 11, 64-bit</p>
-<div class="oses" role="group" aria-label="Xem trang cho máy"><button type="button" data-os-set="mac" aria-pressed="true"><svg class="i " aria-hidden="true"><use href="#i-mac"/></svg>Mac</button><button type="button" data-os-set="win" aria-pressed="false"><svg class="i " aria-hidden="true"><use href="#i-win"/></svg>Windows</button></div>
+<div class="oses" role="group" aria-label="Xem trang cho máy"><button type="button" data-os-set="mac" data-ev="system_click" data-label="mac" aria-pressed="true"><svg class="i " aria-hidden="true"><use href="#i-mac"/></svg>Mac</button><button type="button" data-os-set="win" data-ev="system_click" data-label="win" aria-pressed="false"><svg class="i " aria-hidden="true"><use href="#i-win"/></svg>Windows</button></div>
 </div>
 <span class="cam"><span class="shot mac" style="--s:1.4545;--x:-22.656%;--y:-11.000%"><img src="../img/mac-vi-read.webp" width="2000" height="1250" alt="Verso dịch một câu tiếng Anh sang tiếng Việt ngay trên trang web" loading="lazy" fetchpriority="high"></span><span class="shot win" style="--s:1.4545;--x:-22.656%;--y:-11.250%"><img data-src="../img/win-vi-read.webp" width="2000" height="1250" alt="Verso dịch một câu tiếng Anh sang tiếng Việt ngay trên trang web" loading="lazy" fetchpriority="high"></span></span>
 </div></section>
@@ -77,19 +84,19 @@ var m=s&&s.getItem('theme');if(m)d.dataset.theme=m;var o=s&&s.getItem('os');d.da
 <section id="privacy" class="priv"><div class="wrap">
 <h2>Chữ bạn dịch được gửi đi đâu?</h2>
 <div><p class="big">Chỉ tới Google Dịch hoặc Microsoft Translator để lấy bản dịch. Verso không giữ lại gì trên mạng.</p>
-<ul><li>Không theo dõi bạn, không bắt tạo tài khoản.</li><li>Dịch chữ trong ảnh thì ảnh vẫn nằm yên trên máy bạn.</li><li>Bạn đồng ý thì Verso mới tự kiểm tra bản mới.</li></ul>
-<p><a href="https://github.com/lbngoc/verso-translate/blob/main/PRIVACY.md">Xem kỹ hơn về quyền riêng tư</a></p></div>
+<ul><li>App không theo dõi bạn, không bắt tạo tài khoản.</li><li>Dịch chữ trong ảnh thì ảnh vẫn nằm yên trên máy bạn.</li><li>Bạn đồng ý thì Verso mới tự kiểm tra bản mới.</li><li>Riêng trang web này có dùng Google Analytics để đếm lượt xem và lượt bấm.</li></ul>
+<p><a href="https://github.com/lbngoc/verso-translate/blob/main/PRIVACY.md" data-ev="document_click" data-label="privacy">Xem kỹ hơn về quyền riêng tư</a></p></div>
 </div></section>
 
 <section id="download" class="get"><div class="wrap">
 <h2>Tải Verso</h2>
 <div class="files">
-<a href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_aarch64.dmg"><b><svg class="i " aria-hidden="true"><use href="#i-mac"/></svg>Mac</b><span>Chip Apple (M1 trở lên)</span></a>
-<a href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_x64.dmg"><b><svg class="i " aria-hidden="true"><use href="#i-mac"/></svg>Mac</b><span>Chip Intel</span></a>
-<a href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_x64-setup.exe"><b><svg class="i " aria-hidden="true"><use href="#i-win"/></svg>Windows</b><span>Windows 10 hoặc 11, 64-bit</span></a>
+<a href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_aarch64.dmg" data-ev="download_click" data-label="Verso_aarch64.dmg"><b><svg class="i " aria-hidden="true"><use href="#i-mac"/></svg>Mac</b><span>Chip Apple (M1 trở lên)</span></a>
+<a href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_x64.dmg" data-ev="download_click" data-label="Verso_x64.dmg"><b><svg class="i " aria-hidden="true"><use href="#i-mac"/></svg>Mac</b><span>Chip Intel</span></a>
+<a href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_x64-setup.exe" data-ev="download_click" data-label="Verso_x64-setup.exe"><b><svg class="i " aria-hidden="true"><use href="#i-win"/></svg>Windows</b><span>Windows 10 hoặc 11, 64-bit</span></a>
 </div>
-<p class="brew mac">Hay dùng Homebrew? <code>brew install --cask lbngoc/tap/verso</code> <button type="button" id="copy"><svg class="i " aria-hidden="true"><use href="#i-copy"/></svg>Sao chép</button></p>
-<div class="faq"><details><summary>Dùng Verso có mất tiền không?</summary><div><p>Không. Cũng không phải tạo tài khoản hay xin mã API.</p></div></details><details class="mac"><summary>Mac không cho mở Verso?</summary><div><p>Verso chưa qua bước xác nhận của Apple nên lần đầu mở sẽ bị macOS chặn. Bạn bấm <b>Done</b>, vào <b>System Settings › Privacy &amp; Security</b>, kéo xuống mục Security rồi bấm <b>Open Anyway</b>. Chỉ phải làm một lần.</p></div></details><details class="win"><summary>Windows báo “Windows protected your PC”?</summary><div><p>Do file cài chưa có chữ ký số nên Windows hỏi lại cho chắc. Bấm <b>More info</b> rồi <b>Run anyway</b> là cài được, không cần quyền admin.</p></div></details><details class="mac"><summary>Sao macOS lại hỏi quyền?</summary><div><p>Có quyền Trợ năng thì Verso mới đọc được chữ bạn bôi đen. Quyền ghi màn hình chỉ cần khi bạn muốn dịch chữ trong ảnh. Lần đầu mở, Verso sẽ chỉ bạn từng bước. Máy chạy macOS 27? <a href="#mac27">Xem video hướng dẫn</a>.</p></div></details></div>
+<p class="brew mac">Hay dùng Homebrew? <code>brew install --cask lbngoc/tap/verso</code> <button type="button" id="copy" data-ev="brew_copy" data-label="homebrew"><svg class="i " aria-hidden="true"><use href="#i-copy"/></svg>Sao chép</button></p>
+<div class="faq"><details data-faq="free"><summary>Dùng Verso có mất tiền không?</summary><div><p>Không. Cũng không phải tạo tài khoản hay xin mã API.</p></div></details><details class="mac" data-faq="mac-blocked"><summary>Mac không cho mở Verso?</summary><div><p>Verso chưa qua bước xác nhận của Apple nên lần đầu mở sẽ bị macOS chặn. Bạn bấm <b>Done</b>, vào <b>System Settings › Privacy &amp; Security</b>, kéo xuống mục Security rồi bấm <b>Open Anyway</b>. Chỉ phải làm một lần.</p></div></details><details class="win" data-faq="win-smartscreen"><summary>Windows báo “Windows protected your PC”?</summary><div><p>Do file cài chưa có chữ ký số nên Windows hỏi lại cho chắc. Bấm <b>More info</b> rồi <b>Run anyway</b> là cài được, không cần quyền admin.</p></div></details><details class="mac" data-faq="mac-permission"><summary>Sao macOS lại hỏi quyền?</summary><div><p>Có quyền Trợ năng thì Verso mới đọc được chữ bạn bôi đen. Quyền ghi màn hình chỉ cần khi bạn muốn dịch chữ trong ảnh. Lần đầu mở, Verso sẽ chỉ bạn từng bước. Máy chạy macOS 27? <a href="#mac27">Xem video hướng dẫn</a>.</p></div></details></div>
 </div></section>
 
 <section id="mac27" class="film mac"><div class="wrap">
@@ -102,15 +109,16 @@ var m=s&&s.getItem('theme');if(m)d.dataset.theme=m;var o=s&&s.getItem('os');d.da
 
 <section id="feedback" class="talk"><div class="wrap">
 <div><h2>Gặp lỗi? Có ý tưởng hay?</h2>
-<p>Cứ viết tiếng Việt thoải mái. Bạn gửi qua GitHub nên cần có tài khoản (miễn phí). Ai cũng xem được nên đừng ghi thông tin riêng tư nhé.</p></div>
+<p>Cứ viết tiếng Việt thoải mái. Bạn gửi qua GitHub nên cần có tài khoản (miễn phí). Ai cũng xem được nên đừng ghi thông tin riêng tư nhé.</p>
+<a class="badge" href="https://unikorn.vn/p/verso?ref=embed-verso" target="_blank" rel="noopener" data-ev="unikorn_click" data-label="badge"><img data-badge="https://unikorn.vn/api/widgets/badge/verso?theme=" alt="Verso trên Unikorn.vn" width="256" height="64" loading="lazy"></a></div>
 <div class="ways">
-<a href="https://github.com/lbngoc/verso-translate/issues/new?template=bug_report.yml"><svg class="i " aria-hidden="true"><use href="#i-bug"/></svg><b>Báo lỗi</b><span>Kể giúp mình bạn đang làm gì thì gặp lỗi. Báo ngay trong app (Giới thiệu › Báo lỗi) thì khỏi phải điền thông tin máy.</span></a>
-<a href="https://github.com/lbngoc/verso-translate/issues/new?template=feature_request.yml"><svg class="i " aria-hidden="true"><use href="#i-idea"/></svg><b>Góp ý tính năng</b><span>Bạn muốn Verso có thêm gì? Vài câu là đủ.</span></a>
-<p><a href="https://github.com/lbngoc/verso-translate/issues">Xem mọi người đã góp ý gì<svg class="i " aria-hidden="true"><use href="#i-out"/></svg></a></p>
+<a href="https://github.com/lbngoc/verso-translate/issues/new?template=bug_report.yml" data-ev="feedback_click" data-label="bug"><svg class="i " aria-hidden="true"><use href="#i-bug"/></svg><b>Báo lỗi</b><span>Kể giúp mình bạn đang làm gì thì gặp lỗi. Báo ngay trong app (Giới thiệu › Báo lỗi) thì khỏi phải điền thông tin máy.</span></a>
+<a href="https://github.com/lbngoc/verso-translate/issues/new?template=feature_request.yml" data-ev="feedback_click" data-label="feature"><svg class="i " aria-hidden="true"><use href="#i-idea"/></svg><b>Góp ý tính năng</b><span>Bạn muốn Verso có thêm gì? Vài câu là đủ.</span></a>
+<p><a href="https://github.com/lbngoc/verso-translate/issues" data-ev="feedback_click" data-label="issues">Xem mọi người đã góp ý gì<svg class="i " aria-hidden="true"><use href="#i-out"/></svg></a></p>
 </div>
 </div></section>
 </main>
-<footer><div class="wrap"><span class="made"><svg class="i " aria-hidden="true"><use href="#i-cup"/></svg>Made with love and caffeine</span><span class="fl"><a href="https://github.com/lbngoc/verso-translate/blob/main/INSTALL.md">Cách cài đặt</a><a href="https://github.com/lbngoc/verso-translate/blob/main/TROUBLESHOOTING.md">Khi gặp trục trặc</a><a href="https://github.com/lbngoc/verso-translate">GitHub</a><a href="../LICENSES.txt">Nhạc và phông chữ</a></span></div></footer>
+<footer><div class="wrap"><span class="made"><svg class="i " aria-hidden="true"><use href="#i-cup"/></svg>Made with love and caffeine</span><span class="fl"><a href="https://github.com/lbngoc/verso-translate/blob/main/INSTALL.md" data-ev="document_click" data-label="install">Cách cài đặt</a><a href="https://github.com/lbngoc/verso-translate/blob/main/TROUBLESHOOTING.md" data-ev="document_click" data-label="troubleshooting">Khi gặp trục trặc</a><a href="https://github.com/lbngoc/verso-translate" data-ev="document_click" data-label="github">GitHub</a><a href="../LICENSES.txt">Nhạc và phông chữ</a></span></div></footer>
 <script src="../main.js"></script>
 </body>
 </html>

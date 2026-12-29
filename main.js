@@ -1,5 +1,20 @@
 {
   const root = document.documentElement;
+  // Click events for Google Analytics (spec 018 FR-021): what was pressed and where, never any text of the visitor.
+  const track = (name, label, el) => {
+    const part = el.closest("section,header,footer");
+    gtag("event", name, { label, place: part.id || part.classList[0] || part.localName, os: root.dataset.os, lang: root.lang });
+  };
+  document.addEventListener("click", (e) => {
+    const el = e.target.closest("[data-ev]");
+    if (el) track(el.dataset.ev, el.dataset.label, el);
+  });
+  document.querySelectorAll("[data-faq]").forEach((d) => d.addEventListener("toggle", () => d.open && track("faq_open", d.dataset.faq, d)));
+  document.querySelectorAll("video").forEach((v) => {
+    const film = v.querySelector("source").getAttribute("src").split("/").pop();
+    v.addEventListener("play", () => track("video_play", film, v), { once: true });
+    v.addEventListener("ended", () => track("video_end", film, v), { once: true });
+  });
   document.querySelectorAll("[data-set]").forEach((a) => {
     // Opened as a file (a local preview), a folder link does not find its index.html.
     if (location.protocol === "file:") a.href += "index.html";
@@ -12,11 +27,15 @@
   // Theme: the computer's choice until the visitor presses the button.
   const theme = document.getElementById("theme");
   const system = matchMedia("(prefers-color-scheme: dark)");
+  const badge = document.querySelector("[data-badge]");
+  // unikorn.vn answers 404 until it has a badge for the product: no broken picture then.
+  badge.addEventListener("error", () => (badge.parentElement.hidden = true));
   const paint = () => {
     const dark = root.dataset.theme ? root.dataset.theme === "dark" : system.matches;
     root.toggleAttribute("data-dark", dark);
     theme.setAttribute("aria-label", { vi: ["Chuyển sang nền tối", "Chuyển sang nền sáng"], en: ["Switch to dark mode", "Switch to light mode"] }[root.lang][+dark]);
     theme.title = theme.getAttribute("aria-label");
+    badge.src = badge.dataset.badge + (dark ? "dark" : "light");
   };
   theme.addEventListener("click", () => {
     root.dataset.theme = root.hasAttribute("data-dark") ? "light" : "dark";
@@ -24,6 +43,7 @@
       localStorage.setItem("theme", root.dataset.theme);
     } catch {}
     paint();
+    track("theme_click", root.dataset.theme, theme);
   });
   system.addEventListener("change", paint);
   paint();

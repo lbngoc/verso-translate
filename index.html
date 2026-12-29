@@ -16,8 +16,15 @@
 <link rel="stylesheet" href="style.css">
 <script>(function(d){var s;try{s=localStorage}catch(e){}
 var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){}
-if(s&&!s.getItem('lang')&&location.protocol!='file:'&&!/[?&]lang=en/.test(location.search)&&document.referrer.indexOf(location.origin+location.pathname+'vi/')!=0&&(/(^|,)vi/i.test((navigator.languages||[navigator.language]).join())||/Ho_Chi_Minh|Saigon/.test(z)))location.replace('vi/'+location.hash);
+if(s&&!s.getItem('lang')&&location.protocol!='file:'&&!/[?&]lang=en/.test(location.search)&&document.referrer.indexOf(location.origin+location.pathname+'vi/')!=0&&(/(^|,)vi/i.test((navigator.languages||[navigator.language]).join())||/Ho_Chi_Minh|Saigon/.test(z))){window.moved=1;try{sessionStorage.setItem('from',document.referrer)}catch(e){}location.replace('vi/'+location.search+location.hash)}
 var m=s&&s.getItem('theme');if(m)d.dataset.theme=m;var o=s&&s.getItem('os');d.dataset.os=o==='win'||o==='mac'?o:/Win/.test(navigator.platform||navigator.userAgent)?'win':'mac'})(document.documentElement)</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+if(!window.moved)(function(d){var c={allow_google_signals:false,allow_ad_personalization_signals:false};
+try{var f=sessionStorage.getItem('from');if(f!==null){sessionStorage.removeItem('from');Object.defineProperty(d,'referrer',{get:function(){return f}})}}catch(e){}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+gtag('consent','default',{analytics_storage:'denied',region:'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH'.split(' ')});
+gtag('js',new Date());gtag('config','G-V0QRNSF1Y6',c);
+if(location.hostname=='apps.ngoclb.com'){var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-V0QRNSF1Y6';d.head.append(s)}})(document)</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Verso", "alternateName": "Verso Translate", "url": "https://apps.ngoclb.com/verso-translate/", "description": "Select text, press a shortcut and read the translation beside it. Verso works on web pages, PDFs and text in pictures. Free, with no account.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "macOS 13+, Windows 10, Windows 11", "inLanguage": ["en", "vi"], "image": "https://apps.ngoclb.com/verso-translate/img/og.jpg", "downloadUrl": "https://apps.ngoclb.com/verso-translate/#download", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Is Verso free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. There is no account to create and no API key to find."}}, {"@type": "Question", "name": "The Mac says it can’t open the app?", "acceptedAnswer": {"@type": "Answer", "text": "Verso isn’t notarized by Apple yet, so macOS blocks it once. Click Done , open System Settings › Privacy & Security , scroll to Security and click Open Anyway ."}}, {"@type": "Question", "name": "Windows shows “Windows protected your PC”?", "acceptedAnswer": {"@type": "Answer", "text": "The installer isn’t code-signed yet, so SmartScreen asks once. Choose More info , then Run anyway . No administrator rights are needed."}}, {"@type": "Question", "name": "Why does macOS ask for permission?", "acceptedAnswer": {"@type": "Answer", "text": "Verso needs Accessibility to read the text you select. Screen Recording is only for Translate Screen, if you turn it on. Setup walks you through both. On macOS 27? Watch how to do it ."}}]}]}</script>
 </head>
 <body>
@@ -26,9 +33,9 @@ var m=s&&s.getItem('theme');if(m)d.dataset.theme=m;var o=s&&s.getItem('os');d.da
 <header>
 <nav class="wrap">
 <a class="logo" href="#top"><img src="img/icon.webp" width="36" height="36" alt="">Verso</a>
-<span class="links"><a href="#how"><svg class="i " aria-hidden="true"><use href="#i-hand"/></svg>How it works</a><a href="#video"><svg class="i " aria-hidden="true"><use href="#i-play"/></svg>Video</a><a href="#privacy"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>Privacy</a><a href="#feedback"><svg class="i " aria-hidden="true"><use href="#i-chat"/></svg>Feedback</a></span>
+<span class="links"><a href="#how" data-ev="nav_click" data-label="how"><svg class="i " aria-hidden="true"><use href="#i-hand"/></svg>How it works</a><a href="#video" data-ev="nav_click" data-label="video"><svg class="i " aria-hidden="true"><use href="#i-play"/></svg>Video</a><a href="#privacy" data-ev="nav_click" data-label="privacy"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>Privacy</a><a href="#feedback" data-ev="nav_click" data-label="feedback"><svg class="i " aria-hidden="true"><use href="#i-chat"/></svg>Feedback</a></span>
 <button type="button" id="theme" aria-label="Dark mode"><svg class="i to-dark" aria-hidden="true"><use href="#i-moon"/></svg><svg class="i to-light" aria-hidden="true"><use href="#i-sun"/></svg></button>
-<span class="lang" role="group" aria-label="Language"><a href="vi/" hreflang="vi" data-set="vi" aria-label="Tiếng Việt">VI</a><a href="./" hreflang="en" data-set="en" aria-label="English" aria-current="true">EN</a></span>
+<span class="lang" role="group" aria-label="Language"><a href="vi/" hreflang="vi" data-set="vi" data-ev="language_click" data-label="vi" aria-label="Tiếng Việt">VI</a><a href="./" hreflang="en" data-set="en" data-ev="language_click" data-label="en" aria-label="English" aria-current="true">EN</a></span>
 </nav>
 </header>
 <main id="top">
@@ -37,9 +44,9 @@ var m=s&&s.getItem('theme');if(m)d.dataset.theme=m;var o=s&&s.getItem('os');d.da
 <p class="entry"><b>ver·so</b> <span class="ipa">/ˈvɜː.səʊ/</span> <i>noun</i><span class="def">The back of a page. Here, the side you can read.</span></p>
 <h1>Translate the words in front of you</h1>
 <p class="lead">Select, press a shortcut, and read the translation beside it. Verso is free for macOS and Windows.</p>
-<p class="cta"><a class="btn mac" href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_aarch64.dmg"><svg class="i " aria-hidden="true"><use href="#i-down"/></svg>Download for Mac</a><a class="btn win" href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_x64-setup.exe"><svg class="i " aria-hidden="true"><use href="#i-down"/></svg>Download for Windows</a><a class="more" href="#download">All downloads</a></p>
+<p class="cta"><a class="btn mac" href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_aarch64.dmg" data-ev="download_click" data-label="Verso_aarch64.dmg"><svg class="i " aria-hidden="true"><use href="#i-down"/></svg>Download for Mac</a><a class="btn win" href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_x64-setup.exe" data-ev="download_click" data-label="Verso_x64-setup.exe"><svg class="i " aria-hidden="true"><use href="#i-down"/></svg>Download for Windows</a><a class="more" href="#download" data-ev="nav_click" data-label="download">All downloads</a></p>
 <p class="req mac">Apple silicon, macOS 13 or later</p><p class="req win">Windows 10 or 11, 64-bit</p>
-<div class="oses" role="group" aria-label="Show this page for"><button type="button" data-os-set="mac" aria-pressed="true"><svg class="i " aria-hidden="true"><use href="#i-mac"/></svg>Mac</button><button type="button" data-os-set="win" aria-pressed="false"><svg class="i " aria-hidden="true"><use href="#i-win"/></svg>Windows</button></div>
+<div class="oses" role="group" aria-label="Show this page for"><button type="button" data-os-set="mac" data-ev="system_click" data-label="mac" aria-pressed="true"><svg class="i " aria-hidden="true"><use href="#i-mac"/></svg>Mac</button><button type="button" data-os-set="win" data-ev="system_click" data-label="win" aria-pressed="false"><svg class="i " aria-hidden="true"><use href="#i-win"/></svg>Windows</button></div>
 </div>
 <span class="cam"><span class="shot mac" style="--s:1.5059;--x:-23.125%;--y:-7.500%"><img src="img/mac-en-read.webp" width="2000" height="1250" alt="Verso translating a French sentence into English inside a web page" loading="lazy" fetchpriority="high"></span><span class="shot win" style="--s:1.5059;--x:-22.656%;--y:-10.000%"><img data-src="img/win-en-read.webp" width="2000" height="1250" alt="Verso translating a French sentence into English inside a web page" loading="lazy" fetchpriority="high"></span></span>
 </div></section>
@@ -79,19 +86,19 @@ var m=s&&s.getItem('theme');if(m)d.dataset.theme=m;var o=s&&s.getItem('os');d.da
 <section id="privacy" class="priv"><div class="wrap">
 <h2>Where does your text go?</h2>
 <div><p class="big">Only to the translator you use: Google Translate or Microsoft Translator.</p>
-<ul><li>Verso collects no usage data and needs no account.</li><li>Pictures taken by Translate Screen never leave your computer.</li><li>It checks for updates by itself only if you agree.</li></ul>
-<p><a href="https://github.com/lbngoc/verso-translate/blob/main/PRIVACY.md">Read the full privacy page</a></p></div>
+<ul><li>The app collects no usage data and needs no account.</li><li>Pictures taken by Translate Screen never leave your computer.</li><li>It checks for updates by itself only if you agree.</li><li>This website, not the app, uses Google Analytics to count visits and clicks.</li></ul>
+<p><a href="https://github.com/lbngoc/verso-translate/blob/main/PRIVACY.md" data-ev="document_click" data-label="privacy">Read the full privacy page</a></p></div>
 </div></section>
 
 <section id="download" class="get"><div class="wrap">
 <h2>Get Verso</h2>
 <div class="files">
-<a href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_aarch64.dmg"><b><svg class="i " aria-hidden="true"><use href="#i-mac"/></svg>Mac</b><span>Apple silicon (M1 or later)</span></a>
-<a href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_x64.dmg"><b><svg class="i " aria-hidden="true"><use href="#i-mac"/></svg>Mac</b><span>Intel</span></a>
-<a href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_x64-setup.exe"><b><svg class="i " aria-hidden="true"><use href="#i-win"/></svg>Windows</b><span>Windows 10 or 11, 64-bit</span></a>
+<a href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_aarch64.dmg" data-ev="download_click" data-label="Verso_aarch64.dmg"><b><svg class="i " aria-hidden="true"><use href="#i-mac"/></svg>Mac</b><span>Apple silicon (M1 or later)</span></a>
+<a href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_x64.dmg" data-ev="download_click" data-label="Verso_x64.dmg"><b><svg class="i " aria-hidden="true"><use href="#i-mac"/></svg>Mac</b><span>Intel</span></a>
+<a href="https://github.com/lbngoc/verso-translate/releases/latest/download/Verso_x64-setup.exe" data-ev="download_click" data-label="Verso_x64-setup.exe"><b><svg class="i " aria-hidden="true"><use href="#i-win"/></svg>Windows</b><span>Windows 10 or 11, 64-bit</span></a>
 </div>
-<p class="brew mac">Or with Homebrew <code>brew install --cask lbngoc/tap/verso</code> <button type="button" id="copy"><svg class="i " aria-hidden="true"><use href="#i-copy"/></svg>Copy</button></p>
-<div class="faq"><details><summary>Is Verso free?</summary><div><p>Yes. There is no account to create and no API key to find.</p></div></details><details class="mac"><summary>The Mac says it can’t open the app?</summary><div><p>Verso isn’t notarized by Apple yet, so macOS blocks it once. Click <b>Done</b>, open <b>System Settings › Privacy &amp; Security</b>, scroll to Security and click <b>Open Anyway</b>.</p></div></details><details class="win"><summary>Windows shows “Windows protected your PC”?</summary><div><p>The installer isn’t code-signed yet, so SmartScreen asks once. Choose <b>More info</b>, then <b>Run anyway</b>. No administrator rights are needed.</p></div></details><details class="mac"><summary>Why does macOS ask for permission?</summary><div><p>Verso needs Accessibility to read the text you select. Screen Recording is only for Translate Screen, if you turn it on. Setup walks you through both. On macOS 27? <a href="#mac27">Watch how to do it</a>.</p></div></details></div>
+<p class="brew mac">Or with Homebrew <code>brew install --cask lbngoc/tap/verso</code> <button type="button" id="copy" data-ev="brew_copy" data-label="homebrew"><svg class="i " aria-hidden="true"><use href="#i-copy"/></svg>Copy</button></p>
+<div class="faq"><details data-faq="free"><summary>Is Verso free?</summary><div><p>Yes. There is no account to create and no API key to find.</p></div></details><details class="mac" data-faq="mac-blocked"><summary>The Mac says it can’t open the app?</summary><div><p>Verso isn’t notarized by Apple yet, so macOS blocks it once. Click <b>Done</b>, open <b>System Settings › Privacy &amp; Security</b>, scroll to Security and click <b>Open Anyway</b>.</p></div></details><details class="win" data-faq="win-smartscreen"><summary>Windows shows “Windows protected your PC”?</summary><div><p>The installer isn’t code-signed yet, so SmartScreen asks once. Choose <b>More info</b>, then <b>Run anyway</b>. No administrator rights are needed.</p></div></details><details class="mac" data-faq="mac-permission"><summary>Why does macOS ask for permission?</summary><div><p>Verso needs Accessibility to read the text you select. Screen Recording is only for Translate Screen, if you turn it on. Setup walks you through both. On macOS 27? <a href="#mac27">Watch how to do it</a>.</p></div></details></div>
 </div></section>
 
 <section id="mac27" class="film mac"><div class="wrap">
@@ -104,15 +111,16 @@ var m=s&&s.getItem('theme');if(m)d.dataset.theme=m;var o=s&&s.getItem('os');d.da
 
 <section id="feedback" class="talk"><div class="wrap">
 <div><h2>Found a problem, or have an idea?</h2>
-<p>Write in English or Vietnamese. The forms are on GitHub, which needs a free account. Anyone can read them, so leave out anything private.</p></div>
+<p>Write in English or Vietnamese. The forms are on GitHub, which needs a free account. Anyone can read them, so leave out anything private.</p>
+<a class="badge" href="https://unikorn.vn/p/verso?ref=embed-verso" target="_blank" rel="noopener" data-ev="unikorn_click" data-label="badge"><img data-badge="https://unikorn.vn/api/widgets/badge/verso?theme=" alt="Verso on Unikorn.vn" width="256" height="64" loading="lazy"></a></div>
 <div class="ways">
-<a href="https://github.com/lbngoc/verso-translate/issues/new?template=bug_report.yml"><svg class="i " aria-hidden="true"><use href="#i-bug"/></svg><b>Report a problem</b><span>Something went wrong? Tell us what you did. Reporting from the app (About › Report a problem) fills in your version and system.</span></a>
-<a href="https://github.com/lbngoc/verso-translate/issues/new?template=feature_request.yml"><svg class="i " aria-hidden="true"><use href="#i-idea"/></svg><b>Suggest a feature</b><span>What should Verso do next? A few sentences are enough.</span></a>
-<p><a href="https://github.com/lbngoc/verso-translate/issues">See what others have sent<svg class="i " aria-hidden="true"><use href="#i-out"/></svg></a></p>
+<a href="https://github.com/lbngoc/verso-translate/issues/new?template=bug_report.yml" data-ev="feedback_click" data-label="bug"><svg class="i " aria-hidden="true"><use href="#i-bug"/></svg><b>Report a problem</b><span>Something went wrong? Tell us what you did. Reporting from the app (About › Report a problem) fills in your version and system.</span></a>
+<a href="https://github.com/lbngoc/verso-translate/issues/new?template=feature_request.yml" data-ev="feedback_click" data-label="feature"><svg class="i " aria-hidden="true"><use href="#i-idea"/></svg><b>Suggest a feature</b><span>What should Verso do next? A few sentences are enough.</span></a>
+<p><a href="https://github.com/lbngoc/verso-translate/issues" data-ev="feedback_click" data-label="issues">See what others have sent<svg class="i " aria-hidden="true"><use href="#i-out"/></svg></a></p>
 </div>
 </div></section>
 </main>
-<footer><div class="wrap"><span class="made"><svg class="i " aria-hidden="true"><use href="#i-cup"/></svg>Made with love and caffeine</span><span class="fl"><a href="https://github.com/lbngoc/verso-translate/blob/main/INSTALL.md">Install guide</a><a href="https://github.com/lbngoc/verso-translate/blob/main/TROUBLESHOOTING.md">Troubleshooting</a><a href="https://github.com/lbngoc/verso-translate">GitHub</a><a href="LICENSES.txt">Music and font</a></span></div></footer>
+<footer><div class="wrap"><span class="made"><svg class="i " aria-hidden="true"><use href="#i-cup"/></svg>Made with love and caffeine</span><span class="fl"><a href="https://github.com/lbngoc/verso-translate/blob/main/INSTALL.md" data-ev="document_click" data-label="install">Install guide</a><a href="https://github.com/lbngoc/verso-translate/blob/main/TROUBLESHOOTING.md" data-ev="document_click" data-label="troubleshooting">Troubleshooting</a><a href="https://github.com/lbngoc/verso-translate" data-ev="document_click" data-label="github">GitHub</a><a href="LICENSES.txt">Music and font</a></span></div></footer>
 <script src="main.js"></script>
 </body>
 </html>
