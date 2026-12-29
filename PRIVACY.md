@@ -58,6 +58,15 @@ notice off). Verso reads it only when you use Translate Screen.
 Verso stores no history of translations. Uninstalling removes the application; the settings and log files
 above can be deleted by hand.
 
+## The website
+
+This section is about the web page <https://apps.ngoclb.com/verso-translate/>, not the app. The page uses Google
+Analytics to count visits and clicks (for example, which download button was pressed). Google receives what
+any website visit shows, such as your IP address, browser and the page you came from, and sets a cookie to
+tell visits apart; for visitors in the EEA, the United Kingdom and Switzerland it sets none. Advertising features
+are off. The page also loads a badge picture from `unikorn.vn`. Downloading and using Verso does not depend on
+any of this: a content blocker can stop both.
+
 ## Telemetry setting
 
 No version of Verso sends telemetry. Older settings files may contain a `telemetry_opt_in` flag; the app
