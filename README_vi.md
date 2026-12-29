@@ -63,7 +63,7 @@ Không theo dõi, không cần tài khoản. Chữ bạn dịch chỉ gửi tớ
 
 ## Trợ giúp và góp ý
 
-[Khi gặp trục trặc (tiếng Anh)](TROUBLESHOOTING.md) · [Báo lỗi](https://github.com/lbngoc/verso-translate/issues/new?template=bug_report.yml) · [Góp ý tính năng](https://github.com/lbngoc/verso-translate/issues/new?template=feature_request.yml) · [Thay đổi từng bản](CHANGELOG.md) · [Bảo mật](SECURITY.md)
+[Khi gặp trục trặc (tiếng Anh)](TROUBLESHOOTING.md) · [Báo lỗi](https://github.com/lbngoc/verso-translate/issues/new?template=bug_report.yml) · [Góp ý tính năng](https://github.com/lbngoc/verso-translate/issues/new?template=feature_request.yml) · [Thay đổi từng bản](CHANGELOG.md) · [Bảo mật](SECURITY.md) · [Dành cho AI agent](https://apps.ngoclb.com/verso-translate/llms-full.txt)
 
 ---
 

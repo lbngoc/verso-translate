@@ -63,7 +63,7 @@ never leave your computer. [Privacy](PRIVACY.md)
 
 ## Help and feedback
 
-[Troubleshooting](TROUBLESHOOTING.md) · [Report a problem](https://github.com/lbngoc/verso-translate/issues/new?template=bug_report.yml) · [Suggest a feature](https://github.com/lbngoc/verso-translate/issues/new?template=feature_request.yml) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
+[Troubleshooting](TROUBLESHOOTING.md) · [Report a problem](https://github.com/lbngoc/verso-translate/issues/new?template=bug_report.yml) · [Suggest a feature](https://github.com/lbngoc/verso-translate/issues/new?template=feature_request.yml) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md) · [For AI agents](https://apps.ngoclb.com/verso-translate/llms-full.txt)
 
 ---
 
